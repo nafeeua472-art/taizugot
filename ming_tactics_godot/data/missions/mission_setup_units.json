@@ -1,0 +1,4305 @@
+{
+  "1": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          3,
+          7
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 8,
+        "defense": 4,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 20,
+        "max_hp": 26,
+        "attack": 9,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 20,
+        "name": "乡民",
+        "faction": "player",
+        "class_id": "civilian",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          5,
+          8
+        ],
+        "hp": 10,
+        "max_hp": 10,
+        "attack": 0,
+        "defense": 0,
+        "move": 0,
+        "leader": false,
+        "boss": false,
+        "npc": true
+      },
+      {
+        "id": 21,
+        "name": "乡民",
+        "faction": "player",
+        "class_id": "civilian",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          6,
+          8
+        ],
+        "hp": 10,
+        "max_hp": 10,
+        "attack": 0,
+        "defense": 0,
+        "move": 0,
+        "leader": false,
+        "boss": false,
+        "npc": true
+      },
+      {
+        "id": 101,
+        "name": "拦路流寇",
+        "faction": "enemy",
+        "class_id": "bandit",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          8,
+          9
+        ],
+        "hp": 14,
+        "max_hp": 14,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "拦路流寇",
+        "faction": "enemy",
+        "class_id": "bandit",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          10,
+          10
+        ],
+        "hp": 14,
+        "max_hp": 14,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "追兵弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          6,
+          4
+        ],
+        "hp": 12,
+        "max_hp": 12,
+        "attack": 5,
+        "defense": 2,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "流寇头目",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          8,
+          3
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 3,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ]
+  },
+  "2": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          2,
+          8
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 8,
+        "defense": 4,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 9,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军",
+        "faction": "player",
+        "class_id": "militia",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          2,
+          6
+        ],
+        "hp": 12,
+        "max_hp": 18,
+        "attack": 6,
+        "defense": 3,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 11,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          4,
+          8
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 12,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          3,
+          11
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          14,
+          7
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          14,
+          10
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          16,
+          6
+        ],
+        "hp": 14,
+        "max_hp": 14,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "元军指挥",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          18,
+          10
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ]
+  },
+  "3": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          3,
+          8
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 9,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          3,
+          10
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          2,
+          7
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 4,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 12,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          2,
+          11
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 3,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          12,
+          7
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          12,
+          10
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          14,
+          6
+        ],
+        "hp": 14,
+        "max_hp": 14,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "元军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          15,
+          11
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 3,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "元军压阵官",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ]
+  },
+  "4": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          4,
+          8
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 9,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          3,
+          7
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 4,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 12,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 3,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军",
+        "faction": "player",
+        "class_id": "militia",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          5,
+          6
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 6,
+        "defense": 3,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          13,
+          6
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          13,
+          10
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          15,
+          5
+        ],
+        "hp": 14,
+        "max_hp": 14,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "元军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          15,
+          12
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 3,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "元军先锋",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          18,
+          8
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ]
+  },
+  "5": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          3,
+          11
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          2,
+          8
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 5,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          4,
+          12
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 4,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          4,
+          7
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          12,
+          8
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          12,
+          11
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          16,
+          7
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "元军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          15,
+          12
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 4,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "粮仓守卫",
+        "faction": "enemy",
+        "class_id": "spearman",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          17,
+          10
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 5,
+        "move": 3,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "守粮官",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          2,
+          10
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "6": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          3,
+          10
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 10,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          3,
+          8
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 5,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          2,
+          12
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 4,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 7,
+        "defense": 4,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          12,
+          8
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          12,
+          11
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          15,
+          6
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          15,
+          10
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "元军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          16,
+          12
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 4,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "渡口守将",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          18,
+          7
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 1,
+        "exp": 0,
+        "pos": [
+          2,
+          9
+        ],
+        "hp": 16,
+        "max_hp": 16,
+        "attack": 6,
+        "defense": 2,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "7": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          4,
+          10
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          3,
+          7
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 6,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          2,
+          11
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          5,
+          8
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 5,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "城外元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          12,
+          7
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "城外元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          12,
+          10
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "城墙弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          16,
+          6
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "城墙弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          16,
+          10
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "城门骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          14,
+          12
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 5,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "城门守将",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          18,
+          8
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          2,
+          8
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "8": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          3,
+          10
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          3,
+          8
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 6,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          2,
+          12
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 5,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          2,
+          8
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "残元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          12,
+          8
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "残元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          12,
+          11
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "府衙弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          15,
+          7
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "府衙弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          15,
+          11
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "残元骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          16,
+          13
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 5,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "残元都尉",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          18,
+          8
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ]
+  },
+  "9": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          5,
+          11
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          4,
+          8
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 6,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          4,
+          12
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 5,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          6,
+          8
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 5,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 2,
+        "exp": 0,
+        "pos": [
+          6,
+          12
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 7,
+        "defense": 3,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "残部步兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          13,
+          7
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "残部步兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          13,
+          11
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "残部弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          15,
+          6
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "残部弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          15,
+          12
+        ],
+        "hp": 18,
+        "max_hp": 18,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "残部骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          17,
+          13
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 5,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "残部统领",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ]
+  },
+  "10": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          3,
+          10
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 8,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 8,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          3,
+          8
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 13,
+        "defense": 7,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          2,
+          12
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 11,
+        "defense": 6,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 9,
+        "defense": 6,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          5,
+          12
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "陈军水卒",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          12,
+          8
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "陈军水卒",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          12,
+          11
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "水寨弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          15,
+          7
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "水寨弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          15,
+          11
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "陈军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          14,
+          13
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 11,
+        "defense": 6,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 106,
+        "name": "水寨护卫",
+        "faction": "enemy",
+        "class_id": "spearman",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          17,
+          9
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 10,
+        "defense": 7,
+        "move": 3,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "陈军先锋",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          18,
+          8
+        ],
+        "hp": 42,
+        "max_hp": 42,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 12,
+        "name": "义军",
+        "faction": "player",
+        "class_id": "militia",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          2,
+          9
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 5,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "11": {
+    "units": [
+      {
+        "id": 5,
+        "name": "朱文正",
+        "faction": "player",
+        "class_id": "commander",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          5,
+          10
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 12,
+        "defense": 9,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 6,
+        "name": "邓愈",
+        "faction": "player",
+        "class_id": "infantry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          5,
+          12
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 8,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 7,
+        "name": "赵德胜",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          4,
+          9
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false,
+        "npc": true
+      },
+      {
+        "id": 8,
+        "name": "薛显",
+        "faction": "player",
+        "class_id": "cavalry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          4,
+          13
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 7,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false,
+        "npc": true
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          6,
+          9
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 9,
+        "defense": 6,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          6,
+          13
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 8,
+        "defense": 4,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "陈军水卒",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          12,
+          8
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "陈军水卒",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          13,
+          12
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "陈军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          15,
+          7
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "陈军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          15,
+          13
+        ],
+        "hp": 20,
+        "max_hp": 20,
+        "attack": 9,
+        "defense": 5,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "陈军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          16,
+          10
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 11,
+        "defense": 6,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 106,
+        "name": "攻城护卫",
+        "faction": "enemy",
+        "class_id": "spearman",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          17,
+          11
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 10,
+        "defense": 7,
+        "move": 3,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "陈军都督",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          18,
+          10
+        ],
+        "hp": 44,
+        "max_hp": 44,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 12,
+        "name": "义军",
+        "faction": "player",
+        "class_id": "militia",
+        "level": 3,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 8,
+        "defense": 5,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "12": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 13,
+        "defense": 9,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 13,
+        "defense": 9,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          4,
+          7
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 14,
+        "defense": 8,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          2,
+          12
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 12,
+        "defense": 7,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 6,
+        "name": "邓愈",
+        "faction": "player",
+        "class_id": "infantry",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          3,
+          10
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 13,
+        "defense": 9,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 7,
+        "name": "廖永忠",
+        "faction": "player",
+        "class_id": "navy",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          5,
+          12
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 12,
+        "defense": 8,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 8,
+        "name": "俞通海",
+        "faction": "player",
+        "class_id": "navy",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          2,
+          7
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 11,
+        "defense": 8,
+        "move": 4,
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false,
+        "npc": true
+      },
+      {
+        "id": 9,
+        "name": "焦立",
+        "faction": "player",
+        "class_id": "firearm",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 12,
+        "defense": 5,
+        "move": 3,
+        "equipment": {
+          "weapon": "hand_cannon"
+        },
+        "leader": false,
+        "boss": false,
+        "npc": true
+      },
+      {
+        "id": 101,
+        "name": "陈军水卒",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          12,
+          8
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "陈军水卒",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          12,
+          12
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "楼船弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          15,
+          7
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "楼船弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          15,
+          12
+        ],
+        "hp": 22,
+        "max_hp": 22,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "陈军火船",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          16,
+          10
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 12,
+        "defense": 6,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 106,
+        "name": "陈友仁",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          17,
+          8
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "陈友谅",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 48,
+        "max_hp": 48,
+        "attack": 14,
+        "defense": 9,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 4,
+        "exp": 0,
+        "pos": [
+          4,
+          12
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 10,
+        "defense": 7,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "13": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 15,
+        "defense": 11,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          3,
+          11
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 14,
+        "defense": 10,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          3,
+          7
+        ],
+        "hp": 40,
+        "max_hp": 40,
+        "attack": 16,
+        "defense": 10,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          2,
+          10
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 14,
+        "defense": 9,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 6,
+        "name": "邓愈",
+        "faction": "player",
+        "class_id": "infantry",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 14,
+        "defense": 10,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          4,
+          8
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 11,
+        "defense": 8,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "张军近卫",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          10,
+          8
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "张军近卫",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          10,
+          10
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "城墙弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          13,
+          6
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "城墙弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          13,
+          12
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "张军骑哨",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          15,
+          13
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 13,
+        "defense": 8,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 106,
+        "name": "内城护卫",
+        "faction": "enemy",
+        "class_id": "spearman",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          17,
+          10
+        ],
+        "hp": 32,
+        "max_hp": 32,
+        "attack": 12,
+        "defense": 9,
+        "move": 3,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 107,
+        "name": "张士信",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          16,
+          9
+        ],
+        "hp": 42,
+        "max_hp": 42,
+        "attack": 14,
+        "defense": 10,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "张士诚",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 50,
+        "max_hp": 50,
+        "attack": 15,
+        "defense": 11,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          2,
+          9
+        ],
+        "hp": 24,
+        "max_hp": 24,
+        "attack": 10,
+        "defense": 6,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "14": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 9,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 40,
+        "max_hp": 40,
+        "attack": 16,
+        "defense": 12,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          4,
+          12
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 15,
+        "defense": 11,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          3,
+          8
+        ],
+        "hp": 42,
+        "max_hp": 42,
+        "attack": 17,
+        "defense": 11,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 15,
+        "defense": 10,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 6,
+        "name": "邓愈",
+        "faction": "player",
+        "class_id": "infantry",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          4,
+          10
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 15,
+        "defense": 11,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 7,
+        "name": "李文忠",
+        "faction": "player",
+        "class_id": "cavalry",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          3,
+          5
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 15,
+        "defense": 9,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          11,
+          8
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 13,
+        "defense": 9,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元兵",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          11,
+          10
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 13,
+        "defense": 9,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          13,
+          6
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "元军弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          13,
+          12
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 12,
+        "defense": 8,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "元军铁骑",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          17,
+          7
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 14,
+        "defense": 9,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 106,
+        "name": "元军铁骑",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 7,
+        "exp": 0,
+        "pos": [
+          17,
+          11
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 14,
+        "defense": 9,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "王保保",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 9,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 52,
+        "max_hp": 52,
+        "attack": 16,
+        "defense": 12,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 5,
+        "exp": 0,
+        "pos": [
+          4,
+          10
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 11,
+        "defense": 8,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  },
+  "15": {
+    "units": [
+      {
+        "id": 1,
+        "name": "朱元璋",
+        "faction": "player",
+        "class_id": "zhu_commander",
+        "innate_skill": "hongwu_rule",
+        "level": 10,
+        "exp": 0,
+        "pos": [
+          3,
+          9
+        ],
+        "hp": 42,
+        "max_hp": 42,
+        "attack": 17,
+        "defense": 13,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": true,
+        "boss": false
+      },
+      {
+        "id": 3,
+        "name": "徐达",
+        "faction": "player",
+        "class_id": "cavalry",
+        "innate_skill": "break_array",
+        "level": 9,
+        "exp": 0,
+        "pos": [
+          4,
+          8
+        ],
+        "hp": 44,
+        "max_hp": 44,
+        "attack": 18,
+        "defense": 12,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 4,
+        "name": "常遇春",
+        "faction": "player",
+        "class_id": "archer",
+        "innate_skill": "wanren_enemy",
+        "level": 9,
+        "exp": 0,
+        "pos": [
+          4,
+          11
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 16,
+        "defense": 11,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 2,
+        "name": "汤和",
+        "faction": "player",
+        "class_id": "infantry",
+        "innate_skill": "iron_wall",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          5,
+          9
+        ],
+        "hp": 40,
+        "max_hp": 40,
+        "attack": 16,
+        "defense": 12,
+        "move": 4,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "plain_blade",
+          "armor": "cloth_armor"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 7,
+        "name": "李文忠",
+        "faction": "player",
+        "class_id": "cavalry",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          2,
+          6
+        ],
+        "hp": 38,
+        "max_hp": 38,
+        "attack": 16,
+        "defense": 10,
+        "move": 5,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 10,
+        "name": "义军枪兵",
+        "faction": "player",
+        "class_id": "spearman",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          4,
+          12
+        ],
+        "hp": 30,
+        "max_hp": 30,
+        "attack": 12,
+        "defense": 9,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 101,
+        "name": "元禁卫军",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          13,
+          8
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 14,
+        "defense": 10,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 102,
+        "name": "元禁卫军",
+        "faction": "enemy",
+        "class_id": "infantry",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          13,
+          10
+        ],
+        "hp": 34,
+        "max_hp": 34,
+        "attack": 14,
+        "defense": 10,
+        "move": 3,
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 103,
+        "name": "元廷弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          16,
+          6
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 13,
+        "defense": 9,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 104,
+        "name": "元廷弓手",
+        "faction": "enemy",
+        "class_id": "archer",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          16,
+          12
+        ],
+        "hp": 28,
+        "max_hp": 28,
+        "attack": 13,
+        "defense": 9,
+        "move": 3,
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 105,
+        "name": "元廷铁骑",
+        "faction": "enemy",
+        "class_id": "cavalry",
+        "level": 8,
+        "exp": 0,
+        "pos": [
+          15,
+          9
+        ],
+        "hp": 36,
+        "max_hp": 36,
+        "attack": 15,
+        "defense": 10,
+        "move": 5,
+        "equipment": {
+          "weapon": "militia_spear"
+        },
+        "leader": false,
+        "boss": false
+      },
+      {
+        "id": 199,
+        "name": "元顺帝",
+        "faction": "enemy",
+        "class_id": "commander",
+        "level": 9,
+        "exp": 0,
+        "pos": [
+          18,
+          9
+        ],
+        "hp": 48,
+        "max_hp": 48,
+        "attack": 14,
+        "defense": 10,
+        "move": 3,
+        "leader": false,
+        "boss": true
+      }
+    ],
+    "reserve_units": [
+      {
+        "id": 11,
+        "name": "义军弓手",
+        "faction": "player",
+        "class_id": "archer",
+        "level": 6,
+        "exp": 0,
+        "pos": [
+          3,
+          11
+        ],
+        "hp": 26,
+        "max_hp": 26,
+        "attack": 11,
+        "defense": 7,
+        "move": 3,
+        "items": {
+          "dry_ration": 1
+        },
+        "equipment": {
+          "weapon": "hunting_bow"
+        },
+        "leader": false,
+        "boss": false
+      }
+    ]
+  }
+}

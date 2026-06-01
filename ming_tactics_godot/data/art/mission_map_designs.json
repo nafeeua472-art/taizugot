@@ -1,0 +1,105 @@
+{
+  "version": "Prototype 0.72",
+  "principle": "每关地图先定义战术主题、地图原型、视觉地标和季节，再落到 terrain_grid 与整图生成。",
+  "archetypes": {
+    "escape": "逃生型：弱势脱险、村巷/田埂/溪桥形成压迫路线。",
+    "camp_duel": "投靠/营寨型：我方旗点与敌营对峙，营门、拒马、辎重形成目标感。",
+    "drill_ground": "演武/整军型：校场、靶场、旗杆、河滩支撑教学与兵种差异。",
+    "stronghold_defense": "防守据点型：旗点对应城门、桥头、府衙或粮仓，敌军多路施压。",
+    "supply_capture": "夺粮/夺点型：目标周围有粮仓、仓墙、田埂，正门与侧路选择明确。",
+    "river_crossing": "渡河/水战型：水域、码头、浅滩、桥梁是主战术结构。",
+    "siege_gate": "城门/攻城型：城墙、城门、护城河和突破口构成推进层次。",
+    "urban_order": "城市治理型：街巷、府衙、民居、市场服务秩序与军纪目标。",
+    "ambush_water": "伏击/水战型：芦苇水湾、伏兵林、船道和退路截断。"
+  },
+  "missions": {
+    "1": {
+      "title": "乱世求生",
+      "archetype": "escape",
+      "season_id": "late_summer",
+      "visual_landmark": "破村、溪桥、荒田",
+      "tactical_question": "朱元璋小队如何从村落边缘脱险，而不是在十字路口平推。",
+      "redesign_notes": "把规则块式十字路改成村巷、田埂和溪桥组成的逃生路线；水域应成为右下逃生边界，不是单纯矩形池。"
+    },
+    "2": {
+      "title": "投身濠州",
+      "archetype": "camp_duel",
+      "season_id": "early_autumn",
+      "visual_landmark": "濠州义军营门、拒马、辎重车",
+      "tactical_question": "守住我方集结点，同时从正门或林地侧翼夺取敌营。",
+      "redesign_notes": "右侧营寨需要门、栅栏和辎重层次；左侧蓝旗应是新入营集结点，而不是普通路口。"
+    },
+    "3": {
+      "title": "濠州整军",
+      "archetype": "drill_ground",
+      "season_id": "early_autumn",
+      "visual_landmark": "校场、靶场、旗杆、河滩",
+      "tactical_question": "通过开阔校场让徐达突进、弓兵压制自然发生。",
+      "redesign_notes": "左右操练区要有不同功能：骑兵冲刺道、弓靶区、河滩边补给点。"
+    },
+    "4": {
+      "title": "滁州保卫战",
+      "archetype": "stronghold_defense",
+      "season_id": "late_autumn",
+      "visual_landmark": "滁州城门、桥头、村寨后方",
+      "tactical_question": "玩家如何在城门主路、林地侧路和河岸压力之间分兵防守。",
+      "redesign_notes": "蓝旗应绑定城门或桥头，地图要有前线和后方；不要再用横路加竖路的抽象防守。"
+    },
+    "5": {
+      "title": "和州取粮",
+      "archetype": "supply_capture",
+      "season_id": "late_autumn",
+      "visual_landmark": "粮仓、仓墙、晒谷场、田埂",
+      "tactical_question": "正门强攻粮仓，还是沿田埂侧路夺取补给。",
+      "redesign_notes": "红旗必须是粮仓核心；周围要有仓墙、装粮车、田埂与守粮岗。"
+    },
+    "6": {
+      "title": "采石渡口",
+      "archetype": "river_crossing",
+      "season_id": "rainy",
+      "visual_landmark": "码头、渡船、浅滩、湿岸",
+      "tactical_question": "抢渡时如何控制码头、浅滩和对岸火力点。",
+      "redesign_notes": "水域应成为真正阻隔，桥/渡口/浅滩构成推进路线。"
+    },
+    "7": {
+      "title": "集庆城外",
+      "archetype": "siege_gate",
+      "season_id": "winter",
+      "visual_landmark": "护城河、城门、攻城道",
+      "tactical_question": "如何接近城门并压制城墙弓手。",
+      "redesign_notes": "城墙必须成为第一眼视觉主角，水渠和城门组成推进层次。"
+    },
+    "8": {
+      "title": "应天安民",
+      "archetype": "urban_order",
+      "season_id": "winter",
+      "visual_landmark": "府衙、街巷、民居、市场",
+      "tactical_question": "如何控制府衙和街巷，同时保护民居秩序。",
+      "redesign_notes": "应天安民不应像野外战，要让街巷、府衙和居民区成为地图结构。"
+    },
+    "9": {
+      "title": "应天整军",
+      "archetype": "stronghold_defense",
+      "season_id": "winter",
+      "visual_landmark": "城内校场、营盘、练兵旗",
+      "tactical_question": "在城内校场中检验防守阵型和出战编成。",
+      "redesign_notes": "守旗压力应来自城内营盘训练，不是重复野外守点。"
+    },
+    "10": {
+      "title": "龙湾设伏",
+      "archetype": "ambush_water",
+      "season_id": "rainy",
+      "visual_landmark": "芦苇水湾、伏兵林、船道",
+      "tactical_question": "如何诱敌深入水湾并截断退路。",
+      "redesign_notes": "地图要有伏击口袋，水道和林地共同形成包围感。"
+    },
+    "11": {
+      "title": "洪都驰援",
+      "archetype": "stronghold_defense",
+      "season_id": "rainy",
+      "visual_landmark": "洪都城墙、湖汊、桥口",
+      "tactical_question": "驰援部队如何突破水网压力，与城防形成呼应。",
+      "redesign_notes": "城墙、湖汊、桥口必须是视觉和战术核心，体现朱文正守洪都的历史场面。"
+    }
+  }
+}

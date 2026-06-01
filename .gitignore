@@ -1,0 +1,17 @@
+# Godot local cache and generated imports.
+.godot/
+ming_tactics_godot/.godot/
+
+# Editor and operating-system noise.
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Office/editor temporary lock files.
+~$*
+**/~$*
+
+# Runtime logs and local scratch output.
+*.log
+*.tmp
+*.bak

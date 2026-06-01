@@ -1,0 +1,731 @@
+# 开发进度日志
+
+## 2026-05-18
+
+- 创建项目计划书 `task_plan.md`。
+- 创建发现记录 `findings.md`。
+- 创建进度日志 `progress.md`。
+- 下一步：实现武将天赋/被动技能灰盒，并跑 Godot 规则测试。
+- 已新增 `scripts/skill_rules.gd`，接入朱元璋「洪武之治」和汤和「铁壁」。
+- 已更新战斗、名册、营帐与 README 到 Prototype 0.17。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：新增第 3 关「濠州整军」灰盒。
+- 已新增第 3 关「濠州整军」，当前史实校对后为徐达加入队伍，义军弓手支援。
+- 已支持 N 键在 1/2/3 关循环。
+- 已补第 3 关关卡数据、地形、对话、结算奖励、切关规则测试。
+- 修复第 3 关道路层覆盖村庄的地图数据问题。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：阶段 3，新增技能按钮与主动技能菜单。
+- 已新增技能按钮和朱元璋主动技能「安众号令」。
+- 已补主动技能菜单、军心消耗、范围治疗、每回合使用限制测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：实现常遇春击破成长灰盒。
+- 已实现常遇春「万人敌」击破成长，并接入第 3 关。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：实现徐达「破阵摧坚」突击技能。
+- 已实现徐达「破阵摧坚」：消耗军心，下一次攻击伤害翻倍。
+- 已补输出伤害倍率、徐达技能可用性、第 3 关徐达天赋配置测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 阶段 3 技能灰盒完成。下一步进入阶段 4：战役进度与营帐养成。
+- 已实现战役库存灰盒：银两、宝物、已通关关卡进入 `campaign_state`。
+- 营帐和胜利文本显示战役库存。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：同名武将跨关卡继承成长。
+- 已实现同名武将跨关卡继承成长。
+- 保存字段：level、exp、max_hp、attack、defense、wanren_attack_bonus。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 阶段 4 核心完成。下一步：改善营帐和战役状态可读性。
+- 已改善营帐文本结构：任务目标、战役库存、我方编成分段更清楚。
+- 已增加按关卡变化的备战提示。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：增强战场上的单位/目标标识。
+- 已实现战场单位和目标标识增强：关键武将短名、普通友军/敌军标记、主将金环、敌将橙环、技能状态角标、旗帜守/取文字。
+- 已补 `_unit_marker_text` 和 `_unit_marker_style` 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.25。
+- 已增强攻击预览状态说明：破阵摧坚、铁壁、万人敌在相关预览中显示效果。
+- 已补 `_attack_preview_status_text` 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.26。
+- 已增强战况日志可读性：技能、奖励、成长、胜败、普通战况自动打标签。
+- 已补 `_format_log_line` 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.27。
+- 下一步：新增阶段 6，第 4 关「滁州保卫战」灰盒。
+- 已新增第 4 关「滁州保卫战」灰盒：朱元璋、汤和、徐达、常遇春与义军守蓝旗，元军先锋分路压境。
+- 已接入第 4 关胜败：守至第 5 回合或击败元军先锋胜利，蓝旗被夺失败。
+- 已补第 4 关关卡数据、地形、对话、奖励和 1/2/3/4 切关循环测试。
+- Prototype 更新到 0.28。
+- 下一步：阶段 7，决定第 5 关内容或先做营帐编成/出战选择。
+- 已新增第 5 关「和州取粮」灰盒：占领红旗粮仓或击败守粮官胜利。
+- 已接入第 5 关地形、开场/回合/胜败对话、营帐提示、结算奖励和 1/2/3/4/5 切关循环。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.29。
+- 下一步：营帐编成/出战选择，或继续新增第 6 关。
+- 已增强营帐编成灰盒：新增出战计划、当前出战人数、队形建议、战役名册成长摘要。
+- 已补营帐编成、战役名册摘要规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.30。
+- 下一步：把营帐编成升级为可交互出战选择，或继续新增第 6 关。
+- 已实现可交互出战选择灰盒：第 1 回合未行动前，营帐数字键可切换非主将出战/候补。
+- 已补出战切换规则测试：主将不可下场、非主将可转候补、候补可回到原始出战格。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.31。
+- 下一步：继续完善出战选择可读性，或推进第 6 关。
+- 已加入关卡候补与出战上限：`reserve_units`、`deployment_limit` 接入主流程和营帐。
+- 第 5 关新增候补义军弓手，满员时必须先撤下一名非主将才能换上。
+- 已补第 5 关候补数据、出战上限和候补阻挡规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.32。
+- 下一步：推进第 6 关灰盒。
+- 已新增第 6 关「采石渡口」灰盒：占领红旗渡口或击败渡口守将胜利。
+- 已接入第 6 关水域/渡口道路地形、敌方远程压制、候补单位、对话、营帐提示、结算奖励和 1/2/3/4/5/6 切关循环。
+- 修复第 6 关地形层优先级，确保渡口道路不会被水域覆盖。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.33。
+- 下一步：阶段 8，六关体验打磨或新增第 7 关。
+- 已补 1-6 关战役叙事衔接：关卡 brief 增加 `campaign` 字段，营帐新增“战役进程”段落。
+- 已补战役进程字段和营帐显示规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.34。
+- 下一步：继续新增第 7 关，或先增加保存/读取战役进度。
+- 已加入战役保存/读取规则层：campaign_state 可转 JSON 文本并清洗恢复。
+- 营帐新增存档状态段落，提示规则层已支持保存/读取。
+- 已补保存 round-trip、坏数据清洗和营帐存档提示测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.35。
+- 下一步：接入真实文件存档按键。
+- 已接入真实文件存档灰盒：营帐内 S 保存、L 读取，路径为 `user://campaign_save.json`。
+- 已更新营帐存档提示。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.36。
+- 下一步：继续新增第 7 关。
+- 已新增第 7 关「集庆城外」灰盒：占领红旗城门或击败城门守将胜利。
+- 已接入第 7 关护城河/城门道路地形、城墙弓手、候补单位、对话、营帐提示、结算奖励和 1-7 关切换循环。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.37。
+- 下一步：继续打磨 1-7 关节奏，或推进第 8 关。
+- 已改善切关可读性：状态栏显示当前关卡进度，如 `关卡 9/9`。
+- 已补 `_mission_progress_text` 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.38。
+- 下一步：继续打磨 1-7 关节奏，或推进第 8 关。
+- 已新增第 8 关「应天安民」灰盒：占领红旗府衙或击败残元都尉胜利。
+- 已接入第 8 关街巷道路、府衙红旗、残元守军、安民/军纪主题对话、营帐提示、结算奖励和 1-8 关切换循环。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.39。
+- 下一步：继续打磨 1-8 关节奏，或推进第 9 关。
+- 已将总关卡数改为由 `mission_rules.gd` 自动计算，N 切关和状态栏进度不再依赖 main 中手写上限。
+- 已补 `max_mission_id` 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.40。
+- 下一步：继续打磨 1-8 关节奏，或推进第 9 关。
+- 已修正胜利提示：多关胜利文案统一为“按 N 下一关”，与实际切关行为一致。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.41。
+- 下一步：继续打磨 1-8 关节奏，或推进第 9 关。
+- 已加入营帐胜利奖励预览：显示当前关卡甲评价的经验、银两和宝物。
+- 已补结算奖励预览 helper 和营帐显示测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.42。
+- 下一步：继续打磨 1-8 关节奏，或推进第 9 关。
+- 已新增第 9 关「应天整军」灰盒：守住蓝旗至第 5 回合或击败残部统领胜利，蓝旗被夺失败。
+- 已接入第 9 关防守地形、敌方压旗 AI、对话、营帐提示、结算奖励和 1-9 关切换循环。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.43。
+- 下一步：继续打磨 1-9 关节奏，或推进第 10 关。
+- 已整理目标判定 helper：占红旗胜利、蓝旗被夺失败、坚守胜利拆成独立判断。
+- 已补第 8/9 关目标 helper 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.44。
+- 下一步：继续打磨 1-9 关节奏，或推进第 10 关。
+- 已新增第 10 关「龙湾设伏」灰盒：占领红旗水寨或击败陈军先锋胜利，加入水路、伏击树林、水寨弓手、候补义军、对话、营帐提示和结算奖励。
+- 已简化关卡加载流程：主场景直接按 mission id 读取地形与配置，降低继续扩关时漏补加载函数的风险。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.45。
+- 已将敌将击破胜利文案整理进 `mission_rules.gd`，主战斗结算循环不再需要为每一关 boss 手写分支。
+- 已补敌将击破胜利文案 fallback 规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.46。
+- 下一步：继续打磨 1-10 关节奏，或推进第 11 关。
+- 已新增第 11 关「洪都驰援」灰盒：守住蓝旗至第 5 回合或击败陈军都督胜利，加入桥口防守、水岸火力、陈军都督、候补义军、对话、营帐提示和结算奖励。
+- 已将红旗占领、蓝旗失败、坚守胜利、守旗压力配置移入 `mission_rules.gd`，主战斗流程继续瘦身。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.47。
+- 下一步：继续打磨 1-11 关节奏，或推进第 12 关。
+- 根据历史校对修正第 11 关：洪都守城主将改为朱文正，朱元璋作为驰援叙事保留；同步更新失败条件、开场/回合/胜败对话、营帐提示和单位标识。
+- 已新增主将撤退失败文案规则，避免固定写成朱元璋撤退。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：继续打磨 1-11 关节奏，或推进第 12 关。
+- 已完成 1-11 关武将史实校对第一轮：常遇春从第 3/4 关移除，改为第 5 关「和州取粮」入队；第 11 关洪都守军改为朱文正、邓愈、赵德胜、薛显。
+- 已同步更新关卡对白、营帐建议、单位短名标识和历史校对规则测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：继续按既定计划打磨 1-11 关节奏，或推进第 12 关。
+- 已加入友军 NPC 规则：赵德胜、薛显在第 11 关以我方 NPC 身份出场，不占玩家出战位，不进入跨关养成；邓愈作为主要武将保持可控；营帐单独显示“友军 NPC”。
+- 已明确早逝名将口径：常遇春这类极有名主将保留可控，后续可做支线条件决定史实战死或救下留队。
+- 已补 NPC 不可主控、NPC 不进战役名册、营帐 NPC 分栏和第 11 关 NPC 身份测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 下一步：继续按既定计划打磨 1-11 关节奏，或推进第 12 关。
+- 已补“武将控制权设计规则”样例测试：常遇春、邓愈必须保持可控；赵德胜、薛显当前作为友军 NPC 表达。
+- 下一步：按该规则继续设计第 12 关武将出场和剧情分工。
+- 已新增 `officer_roster_design.md`，把主控武将、可升格武将、友军 NPC、谋士文臣、敌方首领分层列出。
+- 已明确文臣/谋士玩法方向：营帐建议、计策、后勤、安民、战役路线和城池治理。
+- 已新增 `class_system_design.md`，设计战斗兵种、指挥兵种、谋士文臣兵种、计策类型、克制关系和转职方向。
+- 已在规则层预留军师、谋士、后勤官、儒臣、使者、水军、亲卫职业标签，并让谋士系拥有 2 格短计策射程。
+- 已实现转职规则灰盒：朱元璋、常遇春、刘基拥有样例转职线，可按等级、已通关关卡、战功计数和路线旗标判定是否可升阶。
+- 已实现普通兵种转职规则灰盒：义军/步兵、枪兵、骑兵、弓兵、水军、谋士、后勤官、儒臣、使者都有基础到高阶的通用转职线。
+- 已新增 `stat_rules.gd` 数值系统灰盒：定义职业成长、个人成长、成长评级、推荐数值、人物数值倾向。
+- 已补数值规则测试：常遇春偏攻击、汤和偏防御、刘基偏技巧/精神，推荐数值可生成 HP/攻防/技巧/命中等字段。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 已完成主场景拆分第一阶段：新增 `map_renderer.gd` 承担地图、旗帜、范围覆盖层和光标绘制；新增 `unit_renderer.gd` 承担单位、短名标识、血条、主将/敌将外环和技能角标绘制。
+- `main.gd` 继续保留原有绘制函数名作为路由，降低后续测试和玩法逻辑受影响的风险。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.48。
+- 下一步：按阶段 9 继续拆敌方 AI，或先做 TileMapLayer 最小试验。
+- 已完成主场景拆分第二阶段：新增 `ai_controller.gd`，把敌军寻路目标、最近我方目标、射程内目标、占位格计算从 `main.gd` 拆出。
+- 已补 AI 规则测试，覆盖敌军向目标移动、选择相邻攻击目标和寻找最近我方单位。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.49。
+- 下一步：继续拆战斗流程/输入处理，或做 TileMapLayer 最小可回退试验。
+- 已完成输入拆分第一步：新增 `input_handler.gd`，统一识别战场、营帐、对话三类按键意图；`main.gd` 保留具体动作执行。
+- 已补输入规则测试，覆盖重开、确认、军令、移动、营帐保存、营帐编成数字键、对话退出。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.50。
+- 下一步：继续拆战斗流程，或先评估 TileMapLayer 最小可回退试验。
+- 已完成战斗流程拆分第一步：新增 `battle_flow.gd`，抽出单位行动标记、玩家回合开始重置、可控单位/NPC 判定和“我方是否全行动”规则。
+- 已补战斗流程规则测试，覆盖可控单位行动结束、友军 NPC 不阻塞回合、玩家回合开始清空已行动与技能使用状态。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.51。
+- 下一步：继续拆攻击结算/回合切换，或做 TileMapLayer 最小可回退试验。
+- 已完成战斗流程拆分第二步：`battle_flow.gd` 接管攻击结算，包含命中/反击结果应用、击破军心奖励、徐达蓄势消耗、常遇春击破成长、战斗经验和战报文本。
+- `main.gd` 的 `_perform_attack()` 现在只负责调用规则、写回结果、推送日志、检查胜败和刷新界面。
+- 已补攻击结算规则测试，覆盖击破、军心 +1、蓄势状态消耗、万人敌成长和经验战报。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.52。
+- 下一步：继续拆回合切换，或做 TileMapLayer 最小可回退试验。
+- 已完成战斗流程拆分第三步：`battle_flow.gd` 接管玩家行动结束后的状态计算，以及敌军回合结束后进入下一我方回合的基础状态计算。
+- `main.gd` 仍负责 UI 刷新、动画等待、胜败检查和回合开始回复，但不再直接拼装这些阶段状态。
+- 已补回合状态规则测试，覆盖最后一名可控单位行动后进入敌军回合、清空选中单位、下一我方回合回到选人阶段并推进回合数。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.53。
+- 下一步：进入 TileMapLayer 最小可回退试验，或继续拆 UI Overlay。
+- 已完成 TileMapLayer 最小可回退试验：新增 `tilemap_layer_adapter.gd`，定义地形 ID 到 TileMapLayer 图集坐标的映射，并提供写入 TileMapLayer 单元格的适配接口。
+- 当前没有替换正式地图渲染，`map_renderer.gd` 的手绘灰盒仍是可玩版本默认显示；TileMapLayer 先作为可测试迁移通道保留。
+- 已补 TileMapLayer 适配测试，覆盖 Godot 运行时 TileMapLayer 可用性、地形格坐标映射、村庄图集坐标和未知地形空坐标 fallback。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.54。
+- 下一步：准备灰盒 TileSet/编辑器场景层，或继续拆 UI Overlay。
+- 已完成 TileMapLayer 灰盒 TileSet 生成：`tilemap_layer_adapter.gd` 可按现有地形颜色运行时生成 5 格横向地形图集，并创建 `TileSetAtlasSource`。
+- 已补 TileSet/TileMapLayer 写入测试，覆盖图集尺寸、TileSet tile_size、atlas source、村庄瓦片创建、TileMapLayer 挂载 TileSet 和单元格写入。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.55。
+- 下一步：接入可开关的 TileMapLayer 预览层，保持手绘地图为默认可玩渲染。
+- 已接入可开关 TileMapLayer 预览层：主场景运行时创建 `TileMapLayer`，挂载程序生成灰盒 TileSet，并可按 T 在手绘地图与瓦片预览之间切换。
+- 默认仍关闭 TileMapLayer 预览，正式可玩版本继续使用 `map_renderer.gd` 手绘灰盒地图；旗帜、范围、单位和光标仍沿用现有绘制。
+- 已补主场景预览层测试，覆盖默认关闭、预览节点创建、开启后显示并写入地形、关闭后隐藏。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.56。
+- 下一步：对比手绘地图与 TileMapLayer 预览效果，再决定是否正式迁移底图渲染。
+- 已完成 TileMapLayer 与手绘地图对齐检查：`tilemap_layer_adapter.gd` 新增预览对齐报告，校验地形网格尺寸、TileMapLayer 使用区域、瓦片尺寸、地图原点和像素矩形。
+- 开启 TileMapLayer 预览时，状态栏会提示预览层是否已对齐。
+- 已补对齐规则测试，覆盖 `terrain_grid` 尺寸、手绘地图像素矩形、TileMapLayer 原点、瓦片尺寸和 used_rect。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.57。
+- 下一步：决定是否让 TileMapLayer 成为默认底图渲染，并保留手绘地图回退开关。
+- 已开始关卡数据外置：新增 `mission_data_loader.gd`，支持按整数字符串 ID 加载 JSON 字典，并在文件缺失或格式不对时回退到代码常量。
+- 已新增 `data/missions/mission_briefs.json`，迁移 1-12 关 brief、胜败条件、可选目标、教学重点和战役进程文本。
+- `mission_rules.gd` 的 `get_mission_brief()` 和 `max_mission_id()` 已改为优先读取 JSON brief，代码内 `MISSION_BRIEFS` 作为 fallback 保留。
+- 已补 JSON brief 加载与 fallback 测试。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.58。
+- 下一步：迁移关卡 setup 基础字段，重点处理 Vector2i 坐标反序列化。
+- 已补 JSON 坐标工具：`mission_data_loader.gd` 支持 `[x,y]` 和 `{x,y}` 两种 JSON 坐标格式转 `Vector2i`，并支持将指定字段批量转换。
+- 已补坐标反序列化测试，覆盖数组坐标、对象坐标、Vector2i 序列化和无效坐标 fallback。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.59。
+- 下一步：迁移关卡 setup 基础字段，先处理旗帜、光标、目标人数、状态文字和开场日志。
+- 已迁移关卡 setup 基础字段：新增 `data/missions/mission_setups_base.json`，外置 1-12 关旗帜开关、旗帜坐标、可选存活人数、部署上限、初始光标、状态文字和开场日志。
+- `mission_rules.gd` 的 `get_mission_setup()` 现在先读取代码中的完整 setup，再用 JSON 基础字段覆盖；单位与候补单位仍保留代码 fallback，降低迁移风险。
+- 已补 setup base JSON 加载测试，覆盖坐标转换、部署上限、开场日志和单位列表 fallback 保留。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.60。
+- 下一步：迁移地形层配置，保留代码 fallback。
+
+## 2026-05-19 (可爱多续写)
+
+- 修复第 12 关集成缺失：补全 BOSS_VICTORY_MESSAGES、LEADER_DEFEAT_MESSAGES、FLAG_CAPTURE_VICTORY_MISSIONS（加 12→13）。
+- 更新 JSON 外置数据：mission_briefs.json + mission_setups_base.json 新增第 12/13 关。
+- 新增第 13 关「平江之战」灰盒：攻城战型，张士诚（lv8 BOSS）、张士信（lv6 副将）、城墙水域封路、街巷村庄地形、候补义军弓手。
+- 已补第 13 关全套数据：brief、setup、terrain、intro/result/turn dialogues、victory/defeat config。
+- 更新测试：适配 max_mission_id=13+，关卡循环扩至 13 关。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.61。
+- 下一步：继续按既定计划打磨 1-13 关节奏，或推进第 14 关，或迁移地形层配置到 JSON。
+
+## 2026-05-19 (可爱多续写·第二波)
+
+- 新增第 14 关「北伐中原」灰盒：平原野战型，王保保（lv9 BOSS）、元军铁骑×2、李文忠入队（lv7 cavalry）。
+- 新增第 15 关「大都入城」灰盒：宫城攻陷型，元顺帝（lv9 BOSS）、元禁卫军/元廷铁骑，终结元朝统治。
+- 已补 14/15 关全套数据：brief、setup、terrain、intro/result/turn dialogues、victory/defeat config、JSON 外置。
+- 更新测试：关卡循环扩至 15 关（max_mission_id → 15 ，wrap 从 15→1）。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.62。
+- 下一步：继续扩关（第16关·大明开国）或进入阶段10第三步（迁移地形层配置到 JSON）。
+- 已迁移已有美术与音乐资源：从 `D:\TaizuGodot\assets` 复制到 Godot 项目 `assets/`，保留 `faces/`、`faces/thumb/`、`music/`、`scenes/`、`tiles/` 原目录结构。
+- 迁移校验：共 206 个文件，约 38.45 MB；包含 47 个 jpg、53 个 png、3 个 mp3、103 个 Godot import 配置文件。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.61。
+- 下一步：建立头像资源索引，把朱元璋、汤和、徐达、常遇春、邓愈、朱文正、刘基等角色映射到 `assets/faces` 和 `assets/faces/thumb`。
+- 已建立头像资源索引：新增 `data/portraits/portrait_index.json`，为朱元璋、汤和、徐达、常遇春、朱文正、邓愈、刘伯温/刘基、李善长、陈友谅等角色配置默认头像、阶段头像、大图与缩略图路径。
+- 已新增 `portrait_rules.gd`，支持按角色名/别名查询头像、默认阶段、指定阶段头像、可用角色列表，以及未知角色空路径 fallback。
+- 已补头像索引测试，覆盖朱元璋阶段头像、刘基别名、徐达 v4、朱文正、陈友谅和未知角色 fallback。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.62。
+- 下一步：在对话或营帐中接入头像预览，先用缩略图，保留无头像 fallback。
+- 已在对话框中接入头像缩略图：对白说话人会通过 `portrait_rules.gd` 查询 `assets/faces/thumb`，有头像时显示在文本左侧，无头像时自动隐藏。
+- 头像加载支持开发期 fallback：如果 Godot 导入缓存尚未生成，会直接从项目图片文件创建纹理，避免资源刚迁移后无法预览。
+- 已补对话头像接入测试，覆盖已索引角色显示头像、未知说话人隐藏头像并清空纹理。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.63。
+- 下一步：在营帐武将列表中接入头像预览，或评估 `assets/tiles` 正式替换 TileMapLayer 地形瓦片。
+- 已在营帐中接入武将头像横排：当前可控出战武将和候补武将会显示已索引缩略图，未知头像自动跳过，头像 tooltip 显示武将姓名。
+- 已补营帐头像测试，覆盖出战武将、候补武将、未知角色和敌军过滤。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.64。
+- 下一步：评估 `assets/tiles` 与 TileMapLayer 的正式地形瓦片替换，或接入 UI/营帐背景音乐。
+- 已将 `assets/tiles` 接入 TileMapLayer 预览层：平地用 `plain.png`，树林用 `forest.png`，河水用 `water.png`，道路暂用 `city.png` 占位，村庄用 `camp.png`。
+- TileMapLayer 预览仍通过 T 键开关，默认战场继续使用手绘灰盒底图，避免未验收瓦片直接影响试玩。
+- 已补资源瓦片 TileSet 测试，覆盖瓦片路径索引、资源图集生成和 TileMapLayer 挂载。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.65。
+- 下一步：打开游戏肉眼验收瓦片预览，或接入 UI/营帐背景音乐。
+- 已接入营帐/UI 背景音乐：打开营帐时播放 `UI-01_洪武大业_v1.mp3`，关闭营帐时停止；文件缺失或读取失败时保持静默 fallback。
+- 已补音乐加载测试，覆盖音乐播放器创建、mp3 资源读取和缺失文件静默 fallback。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.66。
+- 下一步：试玩验收对话头像、营帐头像、TileMapLayer 资源瓦片预览和营帐音乐；之后决定是否正式替换默认底图。
+- 已生成整体战场 AI 风格基准图：`assets/concepts/hongdu_battlefield_style_reference_v1.png`，用于提取明初战场地图风格。
+- 已从整体图裁切 128x128 地形参考块，并输出 64x64 AI 实验瓦片到 `assets/tiles_ai_experimental/`。
+- 已新增 `data/art/tile_ai_pipeline.json` 和 `tile_art_rules.gd`，记录整体图、参考裁切和实验瓦片索引。
+- TileMapLayer 预览层现在优先使用 AI 实验瓦片；实验瓦片缺失时自动回退到原 `assets/tiles`。
+- 已新增 `art_tile_ai_workflow.md`，记录“整体 AI 图 -> 裁切参考 -> 实验瓦片 -> 正式无缝瓦片”的生产流程。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.67。
+- 下一步：试玩 T 键 AI 瓦片预览，重点看道路、水面、村庄和单位标识是否互相干扰。
+- 根据对照检查，放弃“整体图硬裁瓦片作为默认预览”的方向，改为“一关一张整图 + PNG 分层”。
+- 已生成第 1 关「乱世求生」整图 V1，并制作逻辑地形对照图；结论是不合格：水沟、道路、村庄和逻辑格子明显错位。
+- 已生成第 1 关整图 V2，并制作 `mission_01_alignment_check_v2.png`；结论是基本对齐：左侧竖路、中部横路、右下水域和两块树林位置可读，但右上仍有多余村落/田地，中心左侧两个村庄格需要强化。
+- 已新增 `mission_map_layers.json`，登记第 1 关候选整图、704x576 缩放底图和对照检查图；当前 `enabled=false`，不替换默认灰盒地图。
+- 已新增 `map_art_rules.gd` 和整图分层绘制入口，后续某关启用分层 PNG 后可直接替换底图，逻辑地形不变。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.68。
+- 下一步：继续修第 1 关整图 V3，去掉右上多余村落，强化 (5,9)、(6,10) 两处村庄，并拆成 base/water/roads/structures/details 分层 PNG。
+- 已生成第 1 关整图 V3：右上多余村落已移除，左侧竖路、中部横路、右下水域、两块树林和 (5,9)/(6,10) 村庄位置均基本对齐。
+- 已生成 `mission_01_alignment_check_v3.png`，作为第 1 关整图和逻辑地形的对照检查图。
+- 已建立第 1 关第一版分层目录 `assets/maps/mission_01/layers_v3/`，包含 `base.png`、`water.png`、`roads.png`、`structures.png`、`details.png`、`atmosphere.png` 和 `alignment_check.png`；当前除 base 外其余层先为空透明层，等待后续精分层。
+- 已更新 `mission_map_layers.json` 指向 V3 与 `layers_v3`，但仍保持 `enabled=false`，不替换默认灰盒地图。
+- 已补 MapArt 规则测试，覆盖第 1 关 V3 候选、对照图、分层目录和禁用状态。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.69。
+- 下一步：在 Godot 中临时启用第 1 关分层底图做实机可读性验收，再决定是否拆分真实 water/roads/structures 层或继续生成第 2 关整图。
+- 已将“关卡整图 AI 生成 + 逻辑对照检查 + 分层 PNG 登记”流程打包为项目内 skill：`skills/mission-layered-map-art/SKILL.md`。
+- 已生成第 2 关「投身濠州」整图 V1、704x576 底图、逻辑对照图和 `layers_v1/` 分层目录；对照结果：第 8 行横路、第 3/18 列竖路、右侧营寨/村庄区、两块树林均可读。
+- 已生成第 3 关「濠州整军」整图 V1、704x576 底图、逻辑对照图和 `layers_v1/` 分层目录；对照结果：底部全宽水域、左右操练场、两块树林和三个补给点均可读。
+- 已更新 `mission_map_layers.json`，登记第 2、3 关候选分层图；当前均保持 `enabled=false`，不替换默认灰盒地图。
+- 已补 MapArt 规则测试，覆盖第 2、3 关候选整图、对照图、分层目录和禁用状态。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.70。
+- 下一步：继续按 skill 生产第 4 关「滁州保卫战」整图，或先临时启用 1-3 关底图做实机可读性验收。
+- 已重新考虑季节变化，将地图美术规则从“单一绿褐色整图”改为“关卡季节驱动整图”。
+- 已在 `mission_map_layers.json` 增加 `season_policy` 与季节档案：夏末、初秋、深秋、冬季、雨季；季节影响色调、植被、水面、泥地/雪地和氛围，但不改变 `terrain_grid` 逻辑。
+- 已为现有关卡候选设置季节：第 1 关夏末，第 2/3 关初秋，第 11 关雨季。
+- 已更新 `map_art_rules.gd`，支持读取 `season_id`、季节档案和生成提示文本。
+- 已更新 `skills/mission-layered-map-art/SKILL.md`，后续每关整图生成前必须确认季节，并在验收中检查季节效果是否干扰地形可读性。
+- 已补季节规则测试，覆盖第 1/2/3/11 关季节映射和 prompt 文本。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.71。
+- 下一步：按季节策略继续第 4 关「滁州保卫战」整图，建议定为深秋或冬季，以区别 1-3 关的夏末/初秋乡野。
+- 已确认前期地图的问题来自原始逻辑地图过于模板化，而不只是 AI 生成效果不佳。
+- 已新增 `map_design_architecture.md`，明确地图设计先于美术生成：关卡叙事、战术命题、地图原型、视觉地标、季节氛围、逻辑地形、整图生成、对照检查。
+- 已新增 `data/art/mission_map_designs.json` 和 `map_design_rules.gd`，为 1-11 关建立地图身份卡：逃生、营寨对峙、校场整军、防守据点、夺粮、渡口、攻城、城内治理、伏击水战等。
+- 已更新 `skills/mission-layered-map-art/SKILL.md`，后续地图生成必须先读取地图原型、视觉地标和战术命题，不能只照 terrain rect 出图。
+- 已重做 1-6 关逻辑地形：
+  - 第 1 关改为破村逃生型：村巷/田埂式弯路、右下溪流边界、破村格。
+  - 第 2 关改为营寨对峙型：左侧集结点、右侧敌营、主门路线与林地侧翼。
+  - 第 3 关改为校场整军型：左右操练区、中部连通、底部河滩、补给点。
+  - 第 4 关改为滁州城门防守型：城门/村寨后方、上路和下路分压、河岸边界。
+  - 第 5 关改为粮仓夺点型：右侧粮仓核心、正门与田埂侧路、北侧水渠。
+  - 第 6 关改为采石渡口型：上下水域、中央宽河、码头/渡口通路与对岸林地。
+- 已将 1-3 关旧候选整图标记为 `stale_after_logic_redesign`，保持 disabled，避免误启用旧图。
+- 已更新 terrain 测试，检查新地图身份点和关键地形；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.72。
+- 下一步：按新逻辑重新生成第 1 关整图，或继续把第 7-11 关逻辑地形也重构成攻城、城市治理、伏击水战和洪都防守地图。
+- 已按重构后的第 1 关逻辑重新生成「乱世求生」整图 V4：左侧破村、弯曲逃生路、右下溪流/湿地边界、两块林地均可读。
+- 已生成 `mission_01_alignment_check_v4.png` 对照图，确认新版地图不再是旧十字路村口结构。
+- 已建立 `assets/maps/mission_01/layers_v4/` 分层目录，并将 `mission_map_layers.json` 从旧 V3 切到 V4。
+- 第 1 关候选状态改为 `candidate_after_logic_redesign`，但仍保持 `enabled=false`，等待实机可读性验收。
+- 已更新 MapArt 规则测试，覆盖第 1 关 V4 候选、V4 对照图、V4 分层目录和禁用状态。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.73。
+- 下一步：按新逻辑重出第 2 关「投身濠州」营寨对峙型整图，替换旧 V1 候选。
+- 已将第 1 关 V4 分层底图正式接入游戏内显示：`mission_map_layers.json` 中第 1 关 `enabled=true`，运行时会加载 `layers_v4/base.png`。
+- 第 2、3 关仍保持候选禁用，避免旧逻辑地图生成图误进游戏。
+- 已更新 MapArt 规则测试，确认第 1 关会加载 V4 base 层，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已尝试启动 Godot 项目用于实机查看第 1 关底图叠加效果。
+- 已同步第 1 关剧情到新版逃生型地图：brief、战役进程、状态栏、开场日志、开场对白、回合压力对白、胜利对白和胜利日志都改为“破村、田埂、溪桥、护民撤离”。
+- 已更新叙事规则测试，确认第 1 关文本不再依赖旧“守村口”表达；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.74。
+- 下一步：按新逻辑重出第 2 关「投身濠州」营寨对峙型整图，替换旧 V1 候选。
+- 已将第 1 关“乡民”落到战场单位：新增 2 名友方 NPC 乡民，标记为 `npc=true`、`class_id=civilian`，不会进入玩家可操作队列。
+- 已更新单位标识：友方乡民 NPC 在战场上显示“民”，颜色略区别于可控蓝色友军。
+- 已补规则测试，确认乡民标识、NPC 数据和第 1 关单位数量；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.75。
+- 下一步：在第 1 关后续加入“乡民存活/撤离到溪桥”的可选目标判定，或继续按新逻辑重出第 2 关「投身濠州」营寨对峙型整图。
+- 已按逃生叙事修正第 1 关站位：朱元璋与汤和在乡民后侧护送，两个拦路流寇站在前方逃生路上，追兵弓手与流寇头目改到上方压迫，不再像正面硬刚。
+- 已同步外置 setup JSON 的光标、状态栏和开场日志，确保运行时读取的是新版“前阻后追”表达。
+- 已补站位规则测试，锁定乡民在前、拦路敌在前方、追兵从上方来的构图；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.76。
+- 下一步：加入第 1 关乡民撤离点/存活目标判定，或继续把追兵升级为真正的回合增援。
+- 已实现第 1 关“护民撤离”闭环：乡民每个我方回合开始沿预设逃生路线向溪桥自动前进，到达溪桥后标记为已撤离并从战场绘制、敌方寻路和攻击目标中移除。
+- 已在地图上绘制绿色“撤”撤离点，第 1 关 HUD 目标显示“乡民撤离”进度，战后仁义评价和结算明细按乡民撤离 0/2、1/2、2/2 计算。
+- 已补规则测试，覆盖乡民前后顺序移动、撤离计数、HUD 进度、撤离点、结算仁义惩罚和敌方忽略已撤离目标；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.77。
+- 下一步：试玩第 1 关逃生节奏，视实际压力决定是否把上方追兵改成真正的回合增援。
+- 已增强第 1 关逃生压力：乡民撤离从“下一回合开始自动前进”改为玩家行动结束后的友方 NPC 自动行动段，玩家必须提前清出逃生路。
+- 已加入第 1 关追兵增援：第 2 回合敌军行动前，上方破墙刷出追兵；第 3 回合敌军行动前，后路再刷追兵。增援事件有去重，避免重复生成。
+- 已补规则测试，覆盖第 1 关追兵增援配置、生成数量和去重；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.78。
+- 下一步优化建议：试玩后调追兵生成位置和回合；再考虑乡民“恐慌停步/受敌邻接不动”、敌人优先追乡民、撤离点附近额外拦截、以及第 1 关专属失败条件“乡民全灭”。
+- 已整理操作菜单：参考主流 SRPG 的 Move/Act/Wait 思路，将单位主菜单固定为“移动、攻击、技能、道具、军令、待机”的稳定顺序，不再因贴脸敌人把攻击顶到第一位。
+- 已增强菜单可读性：行动菜单顶部显示当前单位名；按钮增加说明文本，提示蓝格移动、红格攻击、技能/军令/道具用途；移动后菜单也保留技能和军令入口。
+- 已补菜单规则测试，确认新顺序与说明文本；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.79。
+- 下一步：试玩操作菜单手感，如仍不舒服，再把“技能/道具/军令”合并为二级“行动”页，或增加键盘快捷键与默认焦点。
+- 已新增战场全局菜单第一版：右侧 HUD 增加“菜单”按钮，点击地图外空地也可打开；菜单包含结束回合、部队、目标、道具、保存、读取、重开。
+- 已实现“结束回合”：将所有可控我方单位标记为已行动，然后进入友方 NPC 行动段和敌军回合；友方 NPC 和敌军不会被误标为玩家已行动。
+- 已将保存入口接到当前战场名册，保存前会先记录可控武将成长；目标和道具入口分别显示当前目标进度与战役库存。
+- 已补全局菜单规则测试，覆盖菜单项和结束回合标记；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.80。
+- 下一步：试玩全局菜单位置和右键空地入口，若手感仍重，可增加键盘快捷键或把“目标/道具”做成更正式的弹窗页。
+- 已继续打磨第 1 关护送压力：敌人行军目标会优先选择未撤离乡民，逼迫玩家主动挡线。
+- 已加入乡民恐慌停步：乡民相邻有敌人时不会继续撤离，并在战斗日志提示“被追兵逼住”。
+- 已加入第 1 关护送失败条件：若乡民无人撤出且全数遇害，则立即失败。
+- 已补规则测试，覆盖乡民被贴身停步、敌人优先追乡民、乡民全灭失败判定；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.81。
+- 修复朱元璋移动后不弹后续菜单的问题：移动后的菜单判断现在会统计攻击、技能、道具和军令，不再只看攻击/道具；朱元璋移动后仍可选择技能或“稳住阵脚”。
+- 已补回归测试，确认朱元璋移动后技能/军令仍保留且不会自动待机；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.82。
+- 下一步：试玩第 1 关实际压力，微调追兵生成回合/位置、乡民路线速度和拦路敌强度。
+- 已继续打磨第 1 关提示可读性：状态栏、开场文字、目标文案同步改成当前护送玩法，不再保留“后续版本开放”的旧说法。
+- 已新增关卡提示 helper：第 1 关会明确提示“乡民自动撤离、被敌贴身停步、追兵优先追乡民”，并在新回合状态栏继续显示。
+- 已补规则测试，覆盖第 1 关目标文案、状态提示拼接、开场文案和护送说明；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.83。
+- 已继续调压第 1 关逃生节奏：前方两名拦路流寇改成更靠前的卡口站位，不再留出过长的安全直道。
+- 已增强第 2 回合上方追兵：由单个近战追兵改为近战加弓手双重压迫；第 3 回合后路追兵刷点前移，更贴近乡民撤离线。
+- 已同步更新第 1 关状态文字、开场战报与回合对白，让“前方卡口、上方压迫、只清一条路”这些节奏信息更一致。
+- 已补规则测试，覆盖卡口站位、双单位增援、后路追兵前移和新版对白；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.84。
+- 已为第 1 关加入 HUD 敌情预告：在目标说明下方提示下一波追兵的方向与回合，首回合预告“第 2 回合上方追兵与弓手压上田埂”，第 2 回合预告“第 3 回合后路追兵贴近撤离线”。
+- 已新增敌情预告 helper，当前先服务第 1 关，后续其他有增援节奏的关卡也可按同一入口扩展。
+- 已补规则测试，覆盖 mission 级预告文本和主场景 `_threat_forecast_text()`；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.85。
+- 已开始把项目往“剧情向 SRPG”方向补强：先扩写第 1-3 关对白，形成“乱世求生→投身濠州→濠州整军”的连续叙事弧线。
+- 已增强第 1 关剧情：加入旁白、乡民出声、断后与护送压力、胜败后的情绪余味，让这关不只是在逃，而是在确立朱元璋“先护人”的人物底色。
+- 已增强第 2 关剧情：加入濠州营中人心不齐、旁观者观望、守旗与立足的含义，使“夺旗/守旗”不只是教学目标，也成为朱元璋立名的一步。
+- 已增强第 3 关剧情：加入徐达主动请战、汤和观察、整军成军的旁白与回合推进，让这关承担“把人带成军”的章节作用。
+- 已新增第 1-3 关额外回合对白事件，补出战场中的情势推进，而不只靠开场与结尾收束。
+- 已补规则测试，覆盖前 3 关扩写后的对白长度、说话人顺序和新增回合事件；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.86。
+- 已继续扩写第 4-6 关剧情，补成“守滁州→取和州粮→夺采石渡口”的连续小章。
+- 已增强第 4 关剧情：把守城的意义从“挡住敌人”提升为“守住百姓信任与立足资格”，加入旁白、义军反应和守城后的余味。
+- 已增强第 5 关剧情：把夺粮的意义从“占点”提升为“军队能不能继续存在”，加入缺粮压力、常遇春开路、战后命脉感与失败时的饥困感。
+- 已增强第 6 关剧情：把采石渡口的意义从“过桥”提升为“把眼光推向江南”，加入对岸压制、桥头意义和战后格局变化。
+- 已新增第 4-6 关额外回合对白事件，补出守城中的观望、夺粮时的饥迫、渡江前的视野变化。
+- 已同步更新 HUD 版本号到 `Prototype 0.87`。
+- 已补规则测试，覆盖第 4-6 关扩写后的对白长度、说话人顺序和新增回合事件；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.87。
+- 已继续扩写第 7-9 关剧情，补成“逼近集庆→应天安民→应天整军”的连续小章。
+- 已增强第 7 关剧情：把“攻城门”提升为“从野战军走向真正争城的势力”，加入城外流民、城内观望和大城门前的分量。
+- 已增强第 8 关剧情：把“清残兵”提升为“接住一座城”，加入百姓对军纪的试探、应天安民的难度和战后“城愿不愿意留下来”的意味。
+- 已增强第 9 关剧情：把“守府衙”提升为“立规矩”，加入旧部、新附、降兵对法度的观望，以及“能打”到“成军”的进一步转化。
+- 已新增第 7-9 关额外回合对白事件，补出门前僵局、城中试探和规矩落地的推进感。
+- 已同步更新 HUD 版本号到 `Prototype 0.88`。
+- 已补规则测试，覆盖第 7-9 关扩写后的对白长度、说话人顺序和新增回合事件；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.88。
+- 已把“人物要有个性和辨识度，说话不要太正”正式写进设计规则：在 `officer_roster_design.md` 新增人物口吻原则，明确朱元璋、汤和、徐达、常遇春、朱文正与百姓/义军的说话风格。
+- 已回刷第 1-9 关主要角色台词，让朱元璋更稳更短、汤和更像老伙计、徐达更利落、常遇春更冲，不再都像在念剧情提纲。
+- 已保持关卡信息关键词不丢，例如溪桥、和州粮仓、采石渡口、集庆、军规等，避免剧情变活以后反而伤到规则测试和信息传达。
+- 已同步更新 HUD 版本号到 `Prototype 0.89`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.89。
+- 已补上第一版暴击框架：战斗结算新增暴击率、暴击判定与 1.5 倍伤害，攻击日志会明确显示“暴击”。
+- 已为朱元璋、汤和、徐达、常遇春接入专属暴击喊话规则；暴击时战场日志会追加角色暴喝，不再只是数字结算。
+- 已在主场景接入独立战场语音播放器；若对应语音文件缺失，会自动回退成文字表现，不影响战斗继续。
+- 已在攻击预览中新增暴击率显示，方便玩家在出手前判断爆发机会。
+- 已新增语音资源目录说明与 MiMo 批量生成脚本：`ming_tactics_godot/tools/generate_mimo_critical_voices.ps1`，后续把生成好的四个 mp3 放入 `assets/voices/critical/` 即可直接生效。
+- 当前环境无法直连外部 TTS 服务，所以语音文件本体仍待外部生成后放入项目；规则与播放框架已就位。
+- 已同步更新 HUD 版本号到 `Prototype 0.90`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.90。
+- 已继续补上暴击视觉反馈三件套的第一版：暴击时战场会触发轻微震屏、攻守双方闪光、目标头顶浮出“暴击 N”飘字，终于不再只有日志在响。
+- 这套表现完全基于现有 Godot 绘制能力实现，没有引入新资源；缺语音时依旧只退化到文字，不影响视觉反馈本身。
+- 已在攻击预览中显示暴击率，和战场上的暴击表现形成闭环，玩家出手前后都能看懂“为什么这一刀更重”。
+- 已新增轻量规则测试，覆盖暴击视觉反馈的触发与过期回收，确保震屏和飘字不会一直残留。
+- 已同步更新 HUD 版本号到 `Prototype 0.91`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.91。
+- 已继续补战斗受击反应：敌将吃暴击但未倒下时会顶一句狠话，核心主将被压到残血时会有短反应，boss 被击破时也会留下收束台词。
+- 这层反馈先走战斗日志，不打断回合流程，节奏上更像传统 SRPG 的“战场叫阵”，不会把一刀一刀的操作拖慢。
+- 角色反应规则已集中进 `battle_bark_rules.gd`，后续扩到邓愈、朱文正、李文忠、沐英等人会很顺，不需要再改战斗主流程。
+- 已新增规则测试，覆盖 boss 击破反应与核心主将残血反应，确保这层个性化反馈持续可用。
+- 已同步更新 HUD 版本号到 `Prototype 0.92`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.92。
+- 已把第二批核心武将接入战斗个性：邓愈、朱文正、李文忠、沐英、蓝玉现在都具备专属暴击台词，其中前四人和蓝玉的口吻已拉开，后续登场即可直接复用。
+- 已继续完善“人物一开口就能听出是谁”的战场层表达：邓愈偏稳阵，朱文正偏守城硬撑，李文忠偏机动抢口，沐英偏沉稳压阵，蓝玉则明显更狠更冒。
+- 已新增规则测试，覆盖第二批核心武将的暴击台词与残血反应，确保人物个性不会只停留在文档里。
+- 已同步更新 HUD 版本号到 `Prototype 0.93`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.93。
+- 已继续扩写敌方首领反应，不再只盯终章大 boss：前中期 `元军先锋 / 守粮官 / 渡口守将 / 城门守将 / 残元都尉 / 残部统领 / 陈军先锋 / 陈军都督` 现在也有各自的挨打与败退口气。
+- 已把 `陈友仁`、`张士信` 这类有名副将接入战场个性层：吃暴击、被压到残血时会出声，不再像无名杂兵一样沉默挨打。
+- 这样从第 4 关一路到后期大战，玩家打到的不是一串换皮血条，而是一批有身份、有嘴脸的对手。
+- 已新增规则测试，覆盖剧情 boss 的受击/败退反应，以及有名副将的暴击/残血反应。
+- 已同步更新 HUD 版本号到 `Prototype 0.94`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.94。
+- 已继续补“击破收束层”：boss 被击破后，战斗日志会追加一条带关卡身份的战报句，不再只是“某某撤退，战斗胜利”。
+- 战报句已覆盖 1-15 关，从护民逃生、夺粮、守城、水战到北伐、大都入城，都有各自的落点，boss 倒下时更像阶段性局势翻面，而不是单纯清空一格血条。
+- 顺手把主场景的几个小脆点也补稳了：`leader / boss / acted` 字段现在更耐缺省，地形读取也能安全兜底，后面做临时演出或测试更省心。
+- 已新增规则测试，覆盖 mission 级 boss 战报文案，以及主场景在 boss 击破时确实会把战报压入战斗日志。
+- 已同步更新 HUD 版本号到 `Prototype 0.95`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.95。
+- 已继续补“击破余波层”：boss 倒下后，战场日志现在会再跟一句环境回声，例如敌阵溃散、城头缓气、水面乱桨、城中人心松动，让胜负翻面的余味再多半步。
+- 余波文案也按关卡身份分别写过，不是通用模板：第 1 关是溪桥前的活路、第 10 关是伏兵火势压过去、第 15 关是宫城里人心先垮，节奏上更像战场回声而不是单纯旁白。
+- 已新增规则测试，覆盖 mission 级余波文案和主场景在 boss 击破后确实会把余波压入战斗日志。
+- 已同步更新 HUD 版本号到 `Prototype 0.96`。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 0.96。
+- 已根据 MiMo 官方流式示例把语音生成链路改成正确实现：流式读取 `delta.audio.data` 的 base64 PCM16 分片，拼成 24kHz 单声道，再本地转成 mp3。
+- 四条暴击语音文件现已实装进项目：`zhu_yuanzhang_crit_01.mp3`、`tang_he_crit_01.mp3`、`xu_da_crit_01.mp3`、`chang_yuchun_crit_01.mp3`。
+- 已清掉语音目录里先前留下的 0 字节试验文件和过期 import 残留，让资源目录恢复干净。
+- 已把测试收紧为真实加载暴击语音文件，不再只是验证路径字符串；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 0.97`。
+- Prototype 更新到 0.97。
+- 已继续回到地图与剧情打磨：重做第 2、4、8、9 关的关键地形骨架，让濠州营门/拒马/辎重、滁州门楼与河岸双线、应天主街与民居街口、军府校场与营舍这些空间身份在 terrain 层里更明确。
+- 已同步更新第 2、4、8、9 关 `status_text` 与 `opening_log`，不再只是泛泛说“守旗/占旗”，而是直接点出营门、门楼、主街、军府这些战场结构和打法重点。
+- 已回刷对应开场对白与战中事件，让第 2 关更像“乱营立足”、第 4 关更像“门楼守城”、第 8 关更像“入城安民”、第 9 关更像“军府整军”。
+- 已为第 2、4、8、9 关补 mission 级状态提示，HUD 会更明确地提醒营心、守门、安民与军府中枢这些关卡重心。
+- Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 0.98`。
+- Prototype 更新到 0.98。
+- 已继续细磨第 5、6、7 关：第 5 关把粮仓战场拉成“仓门 + 晒谷场 + 田埂侧路”，第 6 关拉成“码头 + 窄桥 + 浅滩 + 湿岸”，第 7 关拉成“护城河 + 门道 + 墙下杀路”的攻城结构。
+- 已同步更新第 5、6、7 关 `status_text` 与 `opening_log`，让玩家在开场就知道自己是在拆晒谷场火力、抢桥头浅滩，还是贴着护城河门道去撞城门。
+- 已回刷第 5、6、7 关开场对白与回合事件：现在常遇春会点出晒谷场和墙头火力，徐达会更明确地说桥头、粮车、门道这些真正的战场抓手。
+- 已补对应状态提示和规则测试，锁定新地形身份点与新文本关键词；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 0.99`。
+- Prototype 更新到 0.99。
+- 已继续细磨第 10、11、12 关大战线：第 10 关拉成“芦苇水湾 + 窄路船道 + 伏兵林”的口袋伏击，第 11 关拉成“城墙 + 桥口 + 湖汊 + 门楼”的洪都守城，第 12 关拉成“风势 + 侧水道 + 楼船外圈 + 旗舰中枢”的湖上决战。
+- 已同步更新第 10、11、12 关 `status_text` 与 `opening_log`，明确提示玩家是在收伏击口、守桥口湖汊，还是先站住侧水道再压旗舰。
+- 已扩写第 10、11 关开场对白与胜败收束，让龙湾和洪都不再只是两句过场；第 12 关则补强战中对白，把火龙枪、风头和水道推进关系说得更明白。
+- 已为第 10、11、12 关补 mission 级状态提示，并更新 terrain / 对话 / 事件测试；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.00`。
+- Prototype 更新到 1.00。
+- 已继续细磨第 13、14、15 关收束线：第 13 关拉成“外城水壕 + 十字主街 + 内城夹墙 + 府衙”的平江攻城，第 14 关拉成“河线 + 土坡 + 侧翼铁骑 + 中军阵”的北伐破阵，第 15 关拉成“外门 + 偏门 + 御道 + 内墙 + 宫城正殿”的大都入城。
+- 已同步更新第 13、14、15 关 `status_text` 与 `opening_log`，明确提示玩家是在先站住主街再压内城、先踩稳河线再撕中军，还是要把外门与宫城几道口一起顶开。
+- 已扩写第 13、14、15 关开场对白、回合事件与胜败收束，让张士诚、王保保、元顺帝三段终局战都有各自的空间逻辑和人物气口。
+- 已顺手修正第 15 关地形判定层级，让大都的道路、宫渠与宫城建筑不再被整图草地覆盖。
+- 已补 mission 13-15 的状态提示、terrain / 对话 / 事件测试，并通过 Godot 规则测试：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.01`。
+- Prototype 更新到 1.01。
+- 已继续调压第 13、14、15 关开局站位：平江把张军前卫前提到门线和主街口，张士信回到内城主街中轴；北伐把元军步阵压到河线后、铁骑外摆到两翼；大都则把禁卫和弓手后撤到宫门与御道内层，形成更明确的“破外门后还要继续啃”的层次。
+- 已同步重排我方主将开局分工：徐达更贴主攻线，汤和更像稳底盘，常遇春/李文忠更明确承担侧切或外翼压力。
+- 已为 mission 13-15 新增站位验证测试，确保后三关的压力骨架不被后续改动悄悄抹平；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.02`。
+- Prototype 更新到 1.02。
+- 已为第 13、14、15 关补战场敌情预告：平江会提前提示主街口与张士信补位，北伐会提前提示两翼铁骑与强渡节点，大都会提前提示外门只是第一层、偏门与内墙会拆开战线。
+- 已补对应规则测试，确认 late-mission 预告能正确出现在 HUD，且不会影响无预告关卡；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.03`。
+- Prototype 更新到 1.03。
+- 已为第 13、14、15 关补 turn 3 中段事件：平江补“主街站稳但侧巷仍在冒人”，北伐补“河线开口但两翼未稳”，大都补“御道顶住但偏门与内墙拆战线”，让 turn 2 到 turn 4 之间不再发木。
+- 已补对应规则测试，锁定 mission 13-15 的 turn 3 事件 id 与对白长度；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.04`。
+- Prototype 更新到 1.04。
+- 已将第 10-15 关首回合 `status_text` 统一压成更短的战场提示句式：保留“水湾、蓝旗、侧水道、十字主街、河线、御道”等关键抓手，但去掉过长说明腔。
+- 已同步更新规则层与外置 mission setup 文案，并通过 Godot 规则测试：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.05`。
+- Prototype 更新到 1.05。
+- 已继续收第 10、11、13、14、15 关开场对白第一句：现在龙湾先讲“送进水湾再收口”，洪都先讲“三处 choke point 一起顶”，平江先讲“先抢十字主街”，北伐先讲“先踩稳河线”，大都先讲“外门不是终点”。
+- 已同步更新 intro 测试断言，让后段关卡的第一句稳定承担“这关怎么打”的职责；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.06`。
+- Prototype 更新到 1.06。
+- 已细磨第 10-15 关 boss 击破后的战报与余波：龙湾更强调“水湾口袋收紧、寨船乱桨”，洪都更强调“桥口与蓝旗前一并稳住”，平江更强调“十字主街被楔开”，北伐更强调“河线以北与两翼铁骑失势”，大都更强调“偏门与御道上的人心溃散”。
+- 已补对应战报测试与战斗日志断言，确认击破 boss 后的日志确实带出各关身份；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.07`。
+- Prototype 更新到 1.07。
+- 已将第 10-15 关 `opening_log` 再压短一轮：保留“水湾口袋、桥口湖汊、侧水道、十字主街、河线铁骑、偏门御道”这些战场抓手，但去掉过长解释，让战斗日志第一页更像总述而不是说明文。
+- 已同步更新规则层与外置 mission setup 数据，并通过 Godot 规则测试：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.08`。
+- Prototype 更新到 1.08。
+- 已细磨第 10-15 关失败侧文案：龙湾失败强调“水湾伏势先散”，洪都失败强调“桥口与蓝旗同乱”，鄱阳湖失败强调“侧水道没站住”，平江失败强调“十字主街没抢住”，北伐失败强调“两翼铁骑卷开前军”，大都失败强调“外门后没续上内层攻势”。
+- 已将失败日志接入 `_set_defeat()`，不再统一只写“队伍被迫撤离”，并补充 leader defeat / blue flag defeat / defeat log 规则测试；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.09`。
+- Prototype 更新到 1.09。
+- 已将第 2、5、6、7、8、10、12、13、14、15 关红旗胜利提示改成 mission 级文案：现在占旗成功也会带出营门、粮仓、渡口、主街、河线、宫城等各关空间身份，不再统一只写“已占领敌方营旗”。
+- 已将 `_check_victory_or_defeat()` 的红旗胜利入口接到 `mission_rules.enemy_flag_victory_message()`，并补充对应规则测试；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.10`。
+- Prototype 更新到 1.10。
+- 已为第 1-15 关补 mission 级 `victory_log_line()`，并在 `_set_victory()` 中先推入战场收束句，再进入额外目标、奖励和评价，让胜利结算前先落一口“这仗到底怎么翻面”的余味。
+- 已补 victory log 规则测试与主流程测试，锁定第 10-15 关的大战收束口径；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已同步更新 HUD 版本号到 `Prototype 1.11`。
+- Prototype 更新到 1.11。
+- 已细磨第 10-15 关胜利对白第一句：龙湾先落“水湾口子合上了”，洪都先落“桥口、湖汊、城心都还在”，鄱阳湖先落“旗舰和侧水道都被钉死”，平江先落“主街和府衙都拿下了”，北伐先落“河线以北已经踹开”，大都先落“偏门和御道都开了”。
+- 已补对应结果对白断言，让后段关卡的 victory 第一声更像刚打完仗的人话，而不是事后总结；Godot 规则测试通过：`All prototype rule tests passed.`
+- Prototype 更新到 1.12。
+- 已细磨第 10-15 关胜利收束句：龙湾更落在“水势和人心”，洪都更落在“城门和蓝旗”，鄱阳湖更落在“火器把天平压过去”，平江更落在“深城对耗到头”，北伐更落在“中原这口气换到我军手里”，大都更落在“那口旧气终于尽了”。
+- 已补对应结果对白断言，并同步更新 HUD 版本号到 `Prototype 1.13`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关失败收束句：龙湾更落在“整片江面主动气没翻过来”，洪都更落在“整口城心被挤开”，鄱阳湖更落在“今晚这口湖势先让出去”，平江更落在“深城壳迟早一层层剥开”，北伐更落在“中原这口气还没换过来”，大都更落在“那口旧气迟早亲手掐灭”。
+- 已补对应失败对白断言，并同步更新 HUD 版本号到 `Prototype 1.14`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关开场旁白第一句：龙湾先点“不是硬拼”，洪都先点“三口气”，鄱阳湖先点“侧水道和旗舰火势”，平江先点“主街重于府衙名头”，北伐先点“河线与两翼”，大都先点“偏门、御道、内墙几层旧势”。
+- 已补对应 intro 断言，并同步更新 HUD 版本号到 `Prototype 1.15`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关 opening_log 第一行：现在第一屏日志和开场旁白统一成同一口径，龙湾先讲“不是硬拼”，洪都先讲“三口气”，鄱阳湖先讲“侧水道和旗舰”，平江先讲“府衙名头不如主街”，北伐先讲“河线与两翼”，大都先讲“偏门、御道、内墙几层旧势”。
+- 已补对应 opening_log 断言，并同步更新 HUD 版本号到 `Prototype 1.16`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关 status_text：现在状态栏那一句也统一成同一口径，龙湾先讲“别硬拼”，洪都先讲“三口气”，鄱阳湖先讲“侧水道和旗舰前火势”，平江先讲“府衙名头前别被深城耗死”，北伐先讲“河线与两翼”，大都先讲“偏门、御道、内墙几层旧势”。
+- 已补对应 status_text 断言，并同步更新 HUD 版本号到 `Prototype 1.17`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关战中提示：龙湾强调“谁先亮刀谁先打坏局”，洪都强调“三口气不能断”，鄱阳湖强调“先把火势送到旗舰脸前”，平江强调“主街不能丢”，北伐强调“别让平野卷起来”，大都强调“别被几层门拆开耗死”。
+- 已为 mission 10-15 补 threat forecast 与 turn 2/3/4 事件断言，并同步更新 HUD 版本号到 `Prototype 1.18`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已为第 10、11、12 关补 turn 3 中段桥段：龙湾补“先把口袋收死再追”，洪都补“三口气要一起稳”，鄱阳湖补“先把旗舰彻底压乱再总压”。
+- 已补对应 forecast 与 turn 3 事件断言，并同步更新 HUD 版本号到 `Prototype 1.19`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关 brief 文案：龙湾改成“水湾设伏、断腰收口、水寨退路”，洪都改成“三线死守、桥口补位、城心续气”，鄱阳湖改成“侧水道争压、火龙枪齐射、旗舰总压”，平江改成“主街夺口、侧巷卡位、夹墙硬破”，北伐改成“河线稳阵、两翼反骑、过河破中军”，大都改成“分层破门、偏门穿插、宫城收气”。
+- 已同步更新后段六关 campaign 说明，让它们更明确地写出“这关真正争的是哪口气”；HUD 版本号更新到 `Prototype 1.20`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 10-15 关营帐提示与队形建议：龙湾强调“先别硬拼、送进水湾口袋”，洪都强调“桥口、湖汊、城心三口气”，鄱阳湖强调“侧水道、火龙枪、旗舰总压”，平江强调“先抢主街、别漏侧巷”，北伐强调“先稳河线和两翼”，大都强调“偏门、御道、内墙分层推进”。
+- 已补第 10-15 关营帐建议断言，并同步更新 HUD 版本号到 `Prototype 1.21`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续细磨第 1-9 关营帐提示与队形建议：乱世求生强调“护乡民往溪桥走”，投身濠州强调“先稳蓝旗这口营心”，濠州整军强调“徐达开阵、汤和守中线”，并同步收紧滁州、和州、采石、集庆、应天安民、应天整军的关前打法提示。
+- 已补第 1-3 关营帐建议断言，并更新旧断言以匹配新版口径；HUD 版本号更新到 `Prototype 1.22`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 2-9 关 brief 文案：投身濠州改成“蓝旗守心、营门夺口、林侧分压”，濠州整军改成“徐达开阵、中线成军、两翼压制”，滁州到应天整军也分别对齐门楼、河岸、仓门、窄桥、门道、府衙、校场这些更具体的空间身份。
+- 已同步更新第 2-9 关 campaign 说明与 objective summary 断言；HUD 版本号更新到 `Prototype 1.23`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 2-9 关 status_text：投身濠州改成“先稳蓝旗营心”，濠州整军改成“徐达先开阵、稳中线”，滁州到应天整军也压成门楼、河岸、晒谷场、浅滩、墙头、军纪、军府这些更短更准的战场提醒。
+- 已同步更新 mission setup 状态断言；HUD 版本号更新到 `Prototype 1.24`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 2-9 关 opening_log 与开场旁白第一句：濠州改成“先争蓝旗营心和营门去路”，整军改成“先开阵不是先上火气”，滁州到应天整军也都对齐成门楼、河岸、仓门、桥头、门道、府衙、军府这些更明确的先手落点。
+- 已为第 2-9 关补 threat forecast：现在营门分压、中线开阵、门楼河岸、晒谷场、桥头浅滩、墙头门道、府衙主街、军府校场这些压力，都会在前两回合前先给一句预告。
+- 已同步更新 opening_log / intro / forecast 断言；HUD 版本号更新到 `Prototype 1.26`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 2-9 关 turn 2 / turn 3 对白：濠州强调“先续营心再谈营门去路”，整军强调“开阵后中线要接口”，和州强调“先拆晒谷场”，采石强调“桥头、浅滩、码头三层卡口”，集庆强调“先清墙头火力”，应天安民强调“先镇府衙”，应天整军强调“军府中轴和规矩一起守”。
+- 已同步补第 2-9 关 turn 2 / turn 3 关键词断言；HUD 版本号更新到 `Prototype 1.27`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已整理“剩余开发路线表”，把当前未完成工作重排为：第 12 关人物与剧情定型、1-11 关节奏复查、地形与单位配置彻底外置、TileMapLayer 路线拍板、后段人物闭环、美术正式化。
+- 这一步是计划书整理，不改游戏逻辑，因此未单独跑新的功能测试。
+- 已完成第 12 关人物与剧情定型：鄱阳湖正式改为廖永忠主控压侧水道、俞通海友军前压、焦立火器支援，替换掉关键位置上的泛用弓手；brief、status、opening、营帐建议、intro 与 turn 2/3 事件全部同步到这套历史人物口径。
+- 已补 mission 12 人物史实与可控/NPC 政策断言，并同步更新 HUD 版本号到 `Prototype 1.28`；Godot 规则测试通过：`All prototype rule tests passed.`
+- 已开始第 2 阶段的 1-11 关节奏复查：先收第 2-9 关胜利/失败第一句，让濠州、整军、守城、取粮、夺渡、攻门、安民、整军这些关卡一开口就先说清“这关到底赢在哪、输在哪”；HUD 版本号更新到 `Prototype 1.29`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：补齐第 2-9 关的胜利战报、击破敌将战报、战场余波和失败战报，让前中段也能像后段一样清楚落下“这一关到底翻了什么、又是从哪里断掉的”；HUD 版本号更新到 `Prototype 1.30`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2、4、5、7、8、9 关敌将一倒后的第一声人物对白，让汤和、徐达、常遇春、百姓这些人的开口更贴各关空间和局势；HUD 版本号更新到 `Prototype 1.31`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2、4、5、7、8、9 关失败侧第一声人物对白，让“营门人心、门楼河岸、粮道肚子、门道攻势、街巷关门、军府号令”这些丢掉的东西都更像人亲口说出来；HUD 版本号更新到 `Prototype 1.32`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2-9 关旁白最后一句，让濠州、滁州、和州、采石、集庆、应天这些关卡在“人物先落地”之后，旁白能更准地一锤定住这仗把主线往哪推了一步；HUD 版本号更新到 `Prototype 1.33`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2-9 关开场旁白第一句，把濠州的营门人心、整军的中线两翼、滁州的信任、和州的补给、采石的过江门槛、集庆的攻城气、应天的城心与营舍秩序都更早地点明；HUD 版本号更新到 `Prototype 1.34`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2-9 关 opening_log 第一行，让战斗日志第一页也统一成营门人心、中线两翼、门楼信任、仓门补给、过江门槛、攻城气、城心与营舍秩序这些更清楚的先手口径；HUD 版本号更新到 `Prototype 1.35`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2-9 关 status_text，让状态栏那一句也统一成营门人心、中线号令、门楼信任、补给气、过江门槛、墙下攻城气、街巷军纪、营舍秩序这些更短更准的战场抓手；HUD 版本号更新到 `Prototype 1.36`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：收第 2-9 关文案查漏，统一 objective summary 里的教学标签，并重写营帐提示与队形建议中的旧口径，让营心、号令、河岸续气、补给火线、桥头浅滩、墙下续攻、府衙主街、军府中轴这些空间抓手在 brief、营帐和战场里说同一种话；HUD 版本号更新到 `Prototype 1.37`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已完成阶段 10 第三步：把 1-15 关地形层配置迁到 `data/missions/mission_terrain_specs.json`，并为读取器补上地形层 JSON 反序列化，继续保留 `mission_rules.gd` 内的 terrain fallback。
+- 已补 terrain json loader 断言，确认外置地形层中的 `[x, y]` 坐标会在读取后转回 `Vector2i`；HUD 版本号更新到 `Prototype 1.38`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已完成阶段 10 第四步：把 1-15 关 `units` 与 `reserve_units` 迁到 `data/missions/mission_setup_units.json`，并为读取器补上单位坐标反序列化；`mission_rules.gd` 继续保留单位常量作为 fallback。
+- 已补 setup units loader 断言，确认外置单位配置中的 `pos` 会在读取后转回 `Vector2i`；HUD 版本号更新到 `Prototype 1.39`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已补 mission json 覆盖度断言：brief、setup base、terrain specs、setup units 四张外置表都必须覆盖 1-15 全部关卡，避免后续改表时静默漏关；HUD 版本号更新到 `Prototype 1.40`。
+- 已为 TileMapLayer 补默认底图 readiness report：同时检查地形资源齐全度和预览对齐结果，让“是否转正”有规则级体检口径，而不只靠肉眼判断；HUD 版本号更新到 `Prototype 1.41`。
+- 已把 TileMapLayer readiness summary 接到预览开关状态文案里：现在开启预览时会直接回显“资源齐全、对齐通过，可继续肉眼验收”，把规则体检结果和手动验收衔接起来；HUD 版本号更新到 `Prototype 1.42`。
+- 已补 `_update_ui()` 的空节点保护与对应断言，确保 TileMapLayer 预览相关测试在未建 UI 控件的 headless 场景里也不会冒脚本错误；HUD 版本号更新到 `Prototype 1.43`。
+- 已补 TileMapLayer 全关卡批量体检：现在可一次检查 1-15 关的资源齐全度与预览对齐是否全部通过，为是否转正提供整批关卡级依据；HUD 版本号更新到 `Prototype 1.44`。
+- 已补 TileMapLayer 转正决策报告：现在会明确区分“规则侧已通过”和“仍需肉眼验收”两层条件，当前建议继续保留默认回退，等手动验收过后再拍板；HUD 版本号更新到 `Prototype 1.45`。
+- 已继续第 2 阶段的 1-11 关节奏复查：为第 2、3、5、6、7、8、9 关补 turn 4 中段收束对白，让“营门、阵线、仓门、过江、城门、街巷、军府”这些前中段空间抓手都能在 turn 4 再续上一口气；并为所有新增事件补稳定 id 与关键词断言；HUD 版本号更新到 `Prototype 1.46`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：为第 2-9 关补 turn 3 视角下的第 4 回合敌情预告，让 HUD 敌情提示能提前告诉玩家“营门、阵线、仓门、桥头、城门、街口、军府”下一口气会从哪里断；并补充对应 forecast 断言；HUD 版本号更新到 `Prototype 1.47`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：为第 10、11 关补 turn 4 中段收束对白和 turn 3 视角下的第 4 回合敌情预告，让龙湾、洪都也补齐“开场预告 -> turn 2/3 续压 -> turn 4 再收一口气”的完整节奏；并补充对应事件与 forecast 断言；HUD 版本号更新到 `Prototype 1.48`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 阶段的 1-11 关节奏复查：细磨第 2-11 关营帐提示与队形建议，让关前建议不只讲第一步怎么摆，还提前交代 turn 4 要守住的那口气，例如营门、阵线、粮道、过江落脚、门道街口、开门人心、军府号令、水寨退船与洪都补位；并补新版营帐断言；HUD 版本号更新到 `Prototype 1.49`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已补 turn 4 节奏完整性护栏：测试现在会强制要求第 2-15 关都存在 turn 4 对话事件，防止后续改文案时把“开场 -> 中段 -> turn 4 收束”这条节奏链悄悄改断；HUD 版本号更新到 `Prototype 1.50`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已细磨第 2、5、6、7、8、9、10 关的教学标签，让任务页与 objective summary 更直接点出后半段真正的抓手，例如“营门续气、粮道续军、对岸立足、入门续攻、开门归城、号令立军、水寨封退”；并同步更新外置 brief、代码 fallback 与摘要断言；HUD 版本号更新到 `Prototype 1.51`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已新增 [battlefield_art_production_plan.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/battlefield_art_production_plan.md)，把战场美术线正式整理成执行书：明确当前继续采用“一关一张整图 + PNG 分层”，并指定先复查第 1 关样板底图、再重做第 2/3 关、随后扩到第 5/6/7 关；同时写清分层规范、样板关要求、季节基调、可复用素材清单和接入标准。版本记录推进到 `Prototype 1.52`。
+- 已新增 [mission_01_art_review_checklist.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_01_art_review_checklist.md)，把第 1 关样板底图单独拆成肉眼验收表，并明确当前 `layers_v4` 仍以 `base` 为主、其余层多为占位透明层，后续验收时必须区分“底图可读”与“分层完成”；版本记录推进到 `Prototype 1.53`。
+- 已按既定方向纠正美术路线：重新强调“每一关底图先用一体成型整图出图”，辅助分层降级为整理、局部覆盖和返修手段，不再作为主交付；并同步修正战场美术执行书、第 1 关验收表、第 1 关复查报告和总计划表的表述。版本记录推进到 `Prototype 1.54`。
+- 已新增 [mission_02_fullbase_art_brief.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_art_brief.md)，把第 2 关 `投身濠州` 的一体成型底图制作目标拆成可执行 brief：明确营门、营心、林侧活路、拒马、辎重和初秋营盘气质必须同时成立。版本记录推进到 `Prototype 1.55`。
+- 已完成第 2 关旧图复查与新图提示包：新增 [mission_02_art_redesign_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_art_redesign_report.md) 明确旧 V1 仍是“十字路测试图 + 右侧营寨框”，不能直接沿用；新增 [mission_02_fullbase_prompt_package.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_prompt_package.md) 提供一体成型底图主提示词、负面提示词和 8 条验收点，后续可直接按此出图。版本记录推进到 `Prototype 1.56`。
+- 已完成第 3 关旧图复查与新图提示包：新增 [mission_03_art_redesign_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_03_art_redesign_report.md) 明确旧 V1 仍像“空地 + 树林 + 水边”的测试平地图，校场/河滩/中线/两翼身份不足；新增 [mission_03_fullbase_art_brief.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_03_fullbase_art_brief.md) 与 [mission_03_fullbase_prompt_package.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_03_fullbase_prompt_package.md)，把一体成型底图制作目标、主提示词、负面提示词和验收点全部钉住。版本记录推进到 `Prototype 1.57`。
+- 已生成并归档第 2 关一体成型候选图 V2：`ming_tactics_godot/assets/maps/mission_02/mission_02_fullbase_candidate_v2_raw.png`。同时新增 [mission_02_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_candidate_v2_review.md)，确认这张图在“营寨对峙、敌营主口、拒马辎重、正门硬/侧路活”上明显优于旧 V1，但因尺寸为 `1387x1134` 且蓝旗营心与路线主次仍可继续压，所以暂定为视觉方向候选，不直接接图。版本记录推进到 `Prototype 1.58`。
+- 已继续第 2 关一体成型候选图迭代：将新生成图归档为 `ming_tactics_godot/assets/maps/mission_02/mission_02_fullbase_candidate_v3_raw.png`，并新增 [mission_02_fullbase_candidate_v3_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_candidate_v3_review.md)。复查确认 V3 在“蓝旗营心、林侧活路、路网主次、左弱右强对峙”上均优于 V2，现定为第 2 关当前最佳构图候选；但因尺寸仍为 `1386x1135`，还需继续压到正式比例后再接图。HUD 版本号更新到 `Prototype 1.59`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已正式拍板战场美术分辨率策略：保持 `22x18 / 32x32` 战棋逻辑格与现有 `704x576` 运行底图不变，同时将战场美术主稿标准提升为 `1408x1152`。同步更新了 `battlefield_art_production_plan.md`、第 2/3 关 brief 与提示包、`mission_map_layers.json`、`map_art_rules.gd` 与对应规则测试，确保后续出图统一按“先画 2x 主稿，再导出运行底图”的口径执行。HUD 版本号更新到 `Prototype 1.60`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 关主稿候选迭代：将新生成图归档为 `ming_tactics_godot/assets/maps/mission_02/mission_02_fullbase_candidate_v4_master.png`，并新增 [mission_02_fullbase_candidate_v4_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_candidate_v4_review.md)。复查确认 V4 是当前第 2 关第一顺位主稿候选：蓝旗营心第一次真正立住，敌营主口与拒马压力、林侧活路可读性均优于 V3；但当前尺寸仍为 `1380x1035`，且门前血痕略偏戏剧化，后续需继续朝正式主稿尺寸与战棋可读性收敛。HUD 版本号更新到 `Prototype 1.61`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续第 2 关主稿候选细磨：将新生成图归档为 `ming_tactics_godot/assets/maps/mission_02/mission_02_fullbase_candidate_v5_master.png`，并新增 [mission_02_fullbase_candidate_v5_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_candidate_v5_review.md)。复查确认 V5 在保持 V4 的蓝旗营心、营门压力与林侧活路基础上，成功收掉了门前过重的血痕戏剧性，整体更像正路的战棋主稿；现取代 V4，成为第 2 关当前第一顺位主稿候选。HUD 版本号更新到 `Prototype 1.62`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已正式锁定第 2 关当前版本：以 V5 为基础导出 `ming_tactics_godot/assets/maps/mission_02/mission_02_fullbase_master_v1.png`（1408x1152 主稿）、`mission_02_fullbase_runtime_v1_704.png`（704x576 运行底图）和 `mission_02_alignment_check_v2.png`（22x18 对照检查图），并将 `mission_map_layers.json`、`test_runner.gd` 与项目版本记录同步切换到这套新资源。当前仍保留 `enabled=false`，等待实机肉眼验收后再决定是否直接启用。HUD 版本号更新到 `Prototype 1.63`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已完成第 3 关主稿纠偏第一轮：将新生成图归档为 `ming_tactics_godot/assets/maps/mission_03/mission_03_fullbase_candidate_v2_master.png`，并新增 [mission_03_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_03_fullbase_candidate_v2_review.md)。复查确认它已经把第 3 关从旧 V1 的“空地+树林”彻底扳回到河滩整军校场的正路上，中线、两翼和河滩身份都能读出来；现定为第 3 关当前第一顺位主稿候选。HUD 版本号更新到 `Prototype 1.64`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已新增 [terrain_movement_design.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/terrain_movement_design.md)，正式写清底图/光卡图/逻辑格共用的地形口径：统一 5 类逻辑地形、6 类移动型，并明确谁能走、谁减速、谁禁行，后续每关底图落格都有同一把尺子。
+- 已新增 `ming_tactics_godot/scripts/terrain_rules.gd`，把地形 ID、地形属性、兵种移动型、天气叠加步耗、选中单位地形说明统一收进规则层；主场景移动计算、敌军追击和状态栏地形提示都已切到这套新规则。
+- 已补地形规则测试：覆盖步军/骑军/水军/谋士/火器/百姓的移动型归类、树林减速、河水禁行、雨天步耗增加、水军过水，以及状态栏地形说明会正确显示“步/骑/水”总览或“对某单位：畅行/移动减半/禁行”。HUD 版本号更新到 `Prototype 1.65`，Godot 规则测试待本轮统一验证。
+- 已把 `obstacle / 障碍` 正式提升为逻辑地形，不再放在后备设计里：营墙、寨栅、城墙、拒马硬封口现在统一视为不可通行；TileMapLayer 预览也补了第 6 格障碍瓦片入口，默认使用 `assets/tiles/gate.png`。
+- 已完成第 1-3 关底图与地形关系审计，新增 [mission_01_02_03_terrain_alignment_audit.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_01_02_03_terrain_alignment_audit.md)：第 1 关基本对齐；第 2 关已补左下溪流 `water`、桥面 `road`、右营墙 `obstacle` 与营门通路；第 3 关确认当前运行图仍是旧 V1，继续保持 disabled，等新版校场主稿锁定后再重做 terrain spec 和 alignment。
+- 已同步更新第 2 关状态提示为“营墙不能穿，只能顶营门或绕林侧切红旗”，并补 mission 2 地形断言，锁住“溪流不可乱穿、营门能走、营墙不能穿”的新口径。HUD 版本号更新到 `Prototype 1.66`，Godot 规则测试通过：`All prototype rule tests passed.`
+- 已完成第 3 关逻辑同步：重做 `mission_03` 的 terrain spec，使其围绕新版校场/河滩主稿落成“中线主道、两翼训练区、号令台、河滩水线、训练障碍”这套结构；同时生成 `mission_03_fullbase_runtime_v1_704.png` 与 `mission_03_alignment_check_v2.png`，并把 `mission_map_layers.json` 正式切到 `mission_03_fullbase_candidate_v2_master.png` 这条新版资源链，旧 V1 不再作为当前索引来源。
+- 已新增 [mission_03_logic_sync_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_03_logic_sync_report.md)，明确第 3 关现在属于“逻辑已同步、主稿未锁、因此继续 disabled”的状态；并同步更新对应规则断言与 HUD 版本号到 `Prototype 1.67`。Godot 规则测试通过：`All prototype rule tests passed.`
+- 已按当前真实进度重写 [task_plan.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/task_plan.md) 总纲为 v2：去掉过时的“继续第 4 关”口径，改为“内容收束 + 地图正式化 + 规则与美术对齐”当前阶段，并把剩余路线重排为“第 3 关锁图、1-11 关节奏复查、样板关地形-底图对齐扩展、TileMapLayer 是否转正、第 5-7 关正式底图推进、兵种/转职/谋士系统落地”六条主线。
+- 已正式锁定第 3 关当前版本：以 `candidate_v2` 为基础导出 `ming_tactics_godot/assets/maps/mission_03/mission_03_fullbase_master_v1.png`（1408x1152 主稿）、`mission_03_fullbase_runtime_v2_704.png`（704x576 运行底图）和 `mission_03_alignment_check_v3.png`（22x18 对照检查图），并将 `mission_map_layers.json`、`test_runner.gd` 与计划记录同步切换到这套新资源。当前仍保留 `enabled=false`，等待实机肉眼验收后再决定是否直接启用。HUD 版本号更新到 `Prototype 1.68`，Godot 规则测试待本轮统一验证。
+- 已完成第 5-7 关地形-底图关系首轮扩展审计，新增 [mission_05_06_07_terrain_alignment_audit.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_06_07_terrain_alignment_audit.md)：第 5 关补了粮仓上/右/下三侧仓围与左侧非门口硬封口，正式把“仓门”落成 `obstacle + 单格通路`；第 7 关补了城门墙体 `obstacle`，让“护城河 -> 门道 -> 城门”变成真正的攻城硬边界；第 6 关先保持桥头/浅滩/码头的分层通路口径，待正式底图与实机手感再决定是否追加障碍。HUD 版本号更新到 `Prototype 1.69`，Godot 规则测试待本轮统一验证。
+- 已补齐第 5、6、7 关正式底图出图前置：新增粮仓、渡口、城门三关的 `fullbase_art_brief + fullbase_prompt_package`，把每关的地图身份、叙事基调、必须有的视觉元素、禁止项、逻辑地形对齐要求和提示词/负面提示词全部固定下来；后续正式出图不再需要重新讨论“这关到底该像什么”。HUD 版本号更新到 `Prototype 1.70`。
+- 已生成第 5、6、7 关第一版逻辑对照图：`mission_05_alignment_check_v1.png`、`mission_06_alignment_check_v1.png`、`mission_07_alignment_check_v1.png`，尺寸统一为 `704x576`；并新增 [mission_05_06_07_alignment_check_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_06_07_alignment_check_report.md)，明确粮仓、渡口、城门三类战场各自的格子骨架和后续正式主稿该围绕的主矛盾。HUD 版本号更新到 `Prototype 1.71`。
+- 已完成第 5 关第一版候选图校验：将生成图归档为 `ming_tactics_godot/assets/maps/mission_05/mission_05_fullbase_candidate_v1_raw.png`，并新增 [mission_05_fullbase_candidate_v1_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_fullbase_candidate_v1_review.md)。复查确认这张图已经能读出“右侧粮仓区、明确仓门、晒谷场、左侧活路、北侧水线”这条第 5 关核心结构，可作为第一版候选保留；但由于当前尺寸为 `1386x1135`，且左侧展开区与仓区核心层次还可继续收，所以暂不锁图。HUD 版本号更新到 `Prototype 1.72`。
+- 已继续第 5 关候选图迭代：将新生成图归档为 `ming_tactics_godot/assets/maps/mission_05/mission_05_fullbase_candidate_v2_raw.png`，并新增 [mission_05_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_fullbase_candidate_v2_review.md)。复查确认 V2 在“左侧展开区更整、中央晒谷场更明确、右侧仓区更封闭、仓门到红旗深处关系更稳”这四点上都优于 V1，现取代 V1 成为第 5 关当前第一顺位候选；但当前尺寸仍为 `1387x1134`，后续仍需继续朝 `1408x1152` 正式主稿和锁图级层次收。HUD 版本号更新到 `Prototype 1.73`。
+- 已继续第 5 关候选图迭代：将新生成图归档为 `ming_tactics_godot/assets/maps/mission_05/mission_05_fullbase_candidate_v3_raw.png`，并新增 [mission_05_fullbase_candidate_v3_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_fullbase_candidate_v3_review.md)。复查确认 V3 在“左侧展开区更整洁、中央晒谷场纵向抓手更强、右侧仓区深压层次更清楚、左中右三段式最稳定”这四点上都优于 V2，现取代 V2 成为第 5 关当前第一顺位候选；但当前尺寸仍为 `1387x1134`，后续仍需继续朝 `1408x1152` 正式主稿和锁图级自然度收。HUD 版本号更新到 `Prototype 1.74`。
+- 已正式锁定第 5 关当前版本：以最新候选图为基础导出 `ming_tactics_godot/assets/maps/mission_05/mission_05_fullbase_master_v1.png`（1408x1152 主稿）、`mission_05_fullbase_runtime_v1_704.png`（704x576 运行底图）和 `mission_05_alignment_check_v2.png`（22x18 对照检查图），并新增 [mission_05_master_lock_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_master_lock_report.md)，将 Mission 5 的资源索引、规则测试和项目记录全部切到这套新稿，正式锁定第 5 关当前版本。当前仍保留 `enabled=false`，等待实机肉眼验收后再决定是否直接启用。HUD 版本号更新到 `Prototype 1.75`。
+- 已启动第 6 关正式底图推进：将第一张生成图归档为 `ming_tactics_godot/assets/maps/mission_06/mission_06_fullbase_candidate_v1_raw.png`，并新增 [mission_06_fullbase_candidate_v1_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_06_fullbase_candidate_v1_review.md)。复查确认这张图已经能稳定读出“桥头、浅滩、码头、对岸落脚点”这四件抢渡核心结构，且水道是真阻隔、不是普通陆战加一条河，可作为第 6 关第一版候选保留；但当前尺寸仍为 `1387x1134`，后续还要继续朝 `1408x1152` 正式主稿和更稳的对岸落脚点表达收。HUD 版本号更新到 `Prototype 1.76`。
+- 已正式锁定第 6 关当前版本：以 `mission_06_fullbase_candidate_v2_raw.png` 为基础导出 `ming_tactics_godot/assets/maps/mission_06/mission_06_fullbase_master_v1.png`（1408x1152 主稿）、`mission_06_fullbase_runtime_v1_704.png`（704x576 运行底图）和 `mission_06_alignment_check_v2.png`（22x18 对照检查图），并新增 [mission_06_master_lock_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_06_master_lock_report.md)，将 Mission 6 的资源索引、规则测试和项目记录全部切到这套新稿，正式锁定第 6 关当前版本。当前仍保留 `enabled=false`，等待实机肉眼验收后再决定是否直接启用。HUD 版本号更新到 `Prototype 1.77`。
+- 已正式锁定第 7 关当前版本：以 `mission_07_fullbase_candidate_v1_raw.png` 为基础导出 `ming_tactics_godot/assets/maps/mission_07/mission_07_fullbase_master_v1.png`（1408x1152 主稿）、`mission_07_fullbase_runtime_v1_704.png`（704x576 运行底图）和 `mission_07_alignment_check_v2.png`（22x18 对照检查图），并新增 [mission_07_master_lock_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_07_master_lock_report.md)，将 Mission 7 的资源索引、规则测试和项目记录全部切到这套新稿，正式锁定第 7 关当前版本。当前仍保留 `enabled=false`，等待实机肉眼验收后再决定是否直接启用。HUD 版本号更新到 `Prototype 1.78`。
+- 已完成已锁底图批次的统一实机验收准备：新增 [locked_maps_visual_qc_checklist.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_checklist.md) 和 [locked_maps_visual_qc_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_report.md)，把第 2、3、5、6、7 关统一纳入待肉眼验收批次；同时在 `map_art_rules.gd` 新增 `missions_pending_visual_qc()`，并补对应断言，确保项目能稳定识别当前所有“已锁图但未启用”的关卡。HUD 版本号更新到 `Prototype 1.79`。
+- 已完成已锁底图批次的第一轮静态启用初判：生成运行底图总览图 `ming_tactics_godot/assets/maps/locked_maps_runtime_contact_sheet.png`，并将结论写入 [locked_maps_visual_qc_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_report.md)。当前建议第 3、5 关可直接考虑启用，第 2、6、7 关建议轻微微调后再启用；同时在 `mission_map_layers.json` 新增 `visual_qc_recommendation` 字段，并在 `map_art_rules.gd` 补 `visual_qc_recommendation()` 与 `missions_ready_to_enable()`，让这批建议能被规则层直接读取。HUD 版本号更新到 `Prototype 1.80`。
+- 已打通正式底图运行时绘制路径：在 `map_art_rules.gd` 新增 `scaled_base_path()` 与 `has_enabled_runtime_base()`，在 `main.gd` 补 `_draw_runtime_base_for_current_mission()`，让已锁图关卡可以直接使用 `scaled_base` 作为游戏内底图，而不再只依赖分层 PNG。并按第一轮静态验收建议，先将第 3、5 关设为 `enabled=true` 进入 in-game visual QA；第 2、6、7 关继续保留待微调状态。HUD 版本号更新到 `Prototype 1.81`。
+- 已完成第 6 关轻微微调收口：以新的桥头主入口微调版重写 `mission_06_fullbase_master_v1.png` 与 `mission_06_fullbase_runtime_v1_704.png`，新增 [mission_06_fullbase_candidate_v3_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_06_fullbase_candidate_v3_review.md)，确认“桥头更先被看见、码头退回配角、三层过法仍成立”。同时将 Mission 6 的 `visual_qc_recommendation` 升级为 `ready_to_enable` 并设为 `enabled=true`，正式进入 in-game visual QA。HUD 版本号更新到 `Prototype 1.82`。
+- 已完成第 7 关轻微微调收口：以新的左侧逼近区补厚版重写 `mission_07_fullbase_master_v1.png` 与 `mission_07_fullbase_runtime_v1_704.png`，新增 [mission_07_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_07_fullbase_candidate_v2_review.md)，确认“逼近区更饱满、门道仍是唯一主压线、护城河/城墙/门楼层次不散”。同时将 Mission 7 的 `visual_qc_recommendation` 升级为 `ready_to_enable` 并设为 `enabled=true`，正式进入 in-game visual QA。HUD 版本号更新到 `Prototype 1.83`。
+- 已完成第 2 关轻微微调收口：以新的蓝旗营心提亮版重写 `mission_02_fullbase_master_v1.png` 与 `mission_02_fullbase_runtime_v1_704.png`，新增 [mission_02_fullbase_candidate_v6_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_02_fullbase_candidate_v6_review.md)，确认“营心更醒目、正门主压线不散、林侧活路仍为辅线”。同时将 Mission 2 的 `visual_qc_recommendation` 升级为 `ready_to_enable` 并设为 `enabled=true`，正式进入 in-game visual QA。HUD 版本号更新到 `Prototype 1.84`。
+- 已完成已锁图批次状态收口：将第 2、3、5、6、7 关从“selected_master_pending_visual_qc / ready_to_enable”统一推进为“default_runtime_base_enabled / enabled_as_default_formal_base”，并在 [locked_maps_visual_qc_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_report.md) 明确写成当前默认正式底图批次；同时在 `map_art_rules.gd` 新增 `missions_default_formal_bases()`，把这批默认正式底图从“待验收名单”里正式摘出来。HUD 版本号更新到 `Prototype 1.85`，Godot 规则测试通过：`All prototype rule tests passed.`。
+- 已继续把正式底图生产线往后推到第 8 关：新增 [mission_08_fullbase_art_brief.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_fullbase_art_brief.md) 与 [mission_08_fullbase_prompt_package.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_fullbase_prompt_package.md)，正式把“城内安民 / 镇府衙型”地图接进一体成型主稿流程，明确主街、府衙、街口、民居口和沿城水线的主次关系。HUD 版本号更新到 `Prototype 1.86`。
+- 已继续补齐第 8 关重构口径：新增 [mission_08_art_redesign_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_art_redesign_report.md)，明确第 8 关不能滑成普通热闹城镇图，也不能滑成第 13 关那种深城硬攻图，而必须保持“主街推进 + 府衙镇心 + 街口军纪”的城内安民身份。HUD 版本号更新到 `Prototype 1.87`。
+- 已继续把第 8 关推进到可直接出图状态：生成 [mission_08_alignment_check_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_alignment_check_report.md) 与对照图 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_alignment_check_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_alignment_check_v1.png)，把蓝旗落脚、主街推进、府衙镇心和两侧街口压力的格子级骨架正式钉死。HUD 版本号更新到 `Prototype 1.88`。
+- 已产出第 8 关第一版候选图并完成复查：将生成图归档为 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_fullbase_candidate_v1_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_fullbase_candidate_v1_raw.png)，并新增 [mission_08_fullbase_candidate_v1_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_fullbase_candidate_v1_review.md)。复查确认它通过第一轮方向校验：府衙核心点、主街推进线、街巷压力和“安民未稳”的气质都已立住，但整体 still 偏整、左侧落脚区还可更像蓝旗起手区，且尺寸仍为 `1387x1134`，后续需继续压到正式主稿标准。HUD 版本号更新到 `Prototype 1.89`。
+- 已产出第 8 关第二版候选图并完成复查：将生成图归档为 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_fullbase_candidate_v2_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_fullbase_candidate_v2_raw.png)，并新增 [mission_08_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_fullbase_candidate_v2_review.md)。复查确认 V2 比 V1 更像“蓝旗起手区 -> 主街推进 -> 府衙镇心”的安民战场：左侧落脚区更成立，主街第一眼更稳，整图也少了一点过整的平面感；现取代 V1，成为第 8 关当前第一顺位候选，但尺寸仍为 `1386x1135`，后续还需继续压到正式主稿标准。HUD 版本号更新到 `Prototype 1.90`。
+- 已产出第 8 关第三版候选图并完成复查：将生成图归档为 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_fullbase_candidate_v3_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_fullbase_candidate_v3_raw.png)，并新增 [mission_08_fullbase_candidate_v3_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_fullbase_candidate_v3_review.md)。复查确认 V3 比 V2 更像“主街一路压到府衙镇心”的安民战场：府衙前场和中轴感更强，整图也继续摆脱了过整的块面感；现取代 V2，成为第 8 关当前第一顺位候选，但左侧蓝旗起手区还能再更成立，且尺寸仍为 `1386x1135`，后续还需继续压到正式主稿标准。HUD 版本号更新到 `Prototype 1.91`。
+- 已正式锁定第 8 关当前版本：以 V4 候选图为基础导出 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_fullbase_master_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_fullbase_master_v1.png)、[D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_fullbase_runtime_v1_704.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_fullbase_runtime_v1_704.png) 与 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_08\mission_08_alignment_check_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_08/mission_08_alignment_check_v1.png)，并新增 [mission_08_master_lock_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_08_master_lock_report.md)。Mission 8 已接入资源索引与测试，并进入 `selected_master_pending_visual_qc`，作为下一张待验收锁图并入统一批次。HUD 版本号更新到 `Prototype 1.92`。
+- 已把第 8 关纳入统一验收批次：更新 [locked_maps_visual_qc_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_report.md) 与 [locked_maps_visual_qc_checklist.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_checklist.md)，并生成新版运行底图总览 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\locked_maps_runtime_contact_sheet_v2.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/locked_maps_runtime_contact_sheet_v2.png)。当前状态清楚分为：第 2、3、5、6、7 关默认正式底图，第 8 关待统一验收。HUD 版本号更新到 `Prototype 1.93`。
+- 已将第 8 关从待验收锁图推进为默认正式底图：`mission_map_layers.json` 中 Mission 8 现为 `default_runtime_base_enabled / enabled_as_default_formal_base / enabled=true`，测试同步要求 `missions_default_formal_bases()` 返回 `[2, 3, 5, 6, 7, 8]`。当前默认正式底图批次扩展为第 2、3、5、6、7、8 关，后续第 8 关只按实机微修项继续记录。HUD 版本号更新到 `Prototype 1.94`。
+- 已继续把正式底图生产线推到第 10 关：新增 [mission_10_fullbase_art_brief.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_fullbase_art_brief.md)、[mission_10_fullbase_prompt_package.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_fullbase_prompt_package.md)、[mission_10_art_redesign_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_art_redesign_report.md) 与 [mission_10_alignment_check_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_alignment_check_report.md)，并生成 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_10\mission_10_alignment_check_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_10/mission_10_alignment_check_v1.png)。第 10 关现在已明确为“水湾设伏 / 口袋收口型”地图，下一步可直接出 candidate_v1。HUD 版本号更新到 `Prototype 1.95`。
+- 已产出第 10 关第一版候选图并完成复查：将生成图归档为 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_10\mission_10_fullbase_candidate_v1_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_10/mission_10_fullbase_candidate_v1_raw.png)，并新增 [mission_10_fullbase_candidate_v1_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_fullbase_candidate_v1_review.md)。复查确认 V1 已能读出水湾口袋、右侧水寨退路和左侧伏兵起手区，但水面仍偏开阔、侧腰收口不够硬，后续需继续压成更强的口袋设伏图。HUD 版本号更新到 `Prototype 1.96`。
+- 已产出第 10 关第二版候选图并完成复查：将生成图归档为 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_10\mission_10_fullbase_candidate_v2_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_10/mission_10_fullbase_candidate_v2_raw.png)，并新增 [mission_10_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_fullbase_candidate_v2_review.md)。复查确认 V2 比 V1 更像“芦苇水湾口袋”：左侧伏兵营、中央收口水湾、下方侧腰芦苇和右侧水寨退路都更清楚；现取代 V1 成为第 10 关当前第一顺位候选，但仍需导出 1408x1152 主稿与 704x576 运行底图后再锁图。HUD 版本号更新到 `Prototype 1.97`。
+- 已基于第 10 关 V2 候选图完成正式锁图链：导出 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_10\mission_10_fullbase_master_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_10/mission_10_fullbase_master_v1.png)、[D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_10\mission_10_fullbase_runtime_v1_704.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_10/mission_10_fullbase_runtime_v1_704.png) 与 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_10\mission_10_alignment_check_v2.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_10/mission_10_alignment_check_v2.png)，并新增 [mission_10_master_lock_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_10_master_lock_report.md)。Mission 10 当前进入 `selected_master_pending_visual_qc`，等待静态/实机验收后再决定是否并入默认正式底图批次。HUD 版本号更新到 `Prototype 1.98`。
+- 已生成包含第 10 关的新版运行底图总览 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\locked_maps_runtime_contact_sheet_v3.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/locked_maps_runtime_contact_sheet_v3.png)。静态复查确认第 10 关能和第 6 关抢渡、第 8 关城内安民拉开身份，水湾设伏、右侧水寨和侧腰芦苇路线均清楚；资源索引已将 Mission 10 标记为 `ready_to_enable`，等待下一步转入默认正式底图批次。HUD 版本号更新到 `Prototype 1.99`。
+- 已将第 10 关从待验收锁图推进为默认正式底图：`mission_map_layers.json` 中 Mission 10 现为 `default_runtime_base_enabled / enabled_as_default_formal_base / enabled=true`，测试同步要求 `missions_default_formal_bases()` 返回 `[2, 3, 5, 6, 7, 8, 10]`。当前默认正式底图批次扩展为第 2、3、5、6、7、8、10 关，后续第 10 关只按实机微修项继续记录。HUD 版本号更新到 `Prototype 2.00`。
+- 已继续把正式底图生产线推到第 11 关：新增 [mission_11_fullbase_art_brief.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_fullbase_art_brief.md)、[mission_11_fullbase_prompt_package.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_fullbase_prompt_package.md)、[mission_11_art_redesign_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_art_redesign_report.md) 与对照图 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_11\mission_11_alignment_check_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_11/mission_11_alignment_check_v1.png)。第 11 关现已明确为“朱文正守洪都 / 桥口湖汊城心三线续气”地图，下一步可直接出 candidate_v1。HUD 版本号更新到 `Prototype 2.01`。
+- 已继续主场景拆分：`battle_flow.gd` 新增 `force_end_player_turn_state()` 与 `finish_enemy_turn_state()`，把“手动结束回合”和“敌军回合收尾后回到下一我方回合”的状态切换继续从 `main.gd` 抽出。
+- 已补对应 battle flow 规则断言，覆盖手动结束回合只标记可控我方、敌军回合收尾会推进回合数并回到 `player_select`；Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.02`。
+- 已继续主场景拆分：`ai_controller.gd` 新增 `plan_enemy_turn_step()`，把“敌军本拍是否先攻击、否则朝目标推进到哪一格、推进后回传哪条战报”收成纯规则 helper，`main.gd` 的敌军回合主循环改为直接消费这份决策结果。
+- 已补对应 AI 规则断言，覆盖守旗压力下敌军会朝蓝旗推进、返回推进后的光标格与战报文本；Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.03`。
+- 已继续把正式底图生产线推进到第 11 关首张候选图：生成 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_11\mission_11_fullbase_candidate_v1_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_11/mission_11_fullbase_candidate_v1_raw.png)，并新增 [mission_11_fullbase_candidate_v1_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_fullbase_candidate_v1_review.md)。
+- 复查确认这张图通过第一轮方向校验：已经立住“洪都守城 / 桥口、湖汊、城心三线续气”的身份，桥口 choke、左中城心和右侧敌压区都能读出来；但中央水面还可再收、左中城心内部主次还能再拉清、右侧敌压区还可更像桥头外压。当前尺寸仍为 `1386x1135`，后续需继续压到 `1408x1152` 正式主稿标准。HUD 版本号更新到 `Prototype 2.04`。
+- 已继续产出第 11 关第二版候选图：生成 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_11\mission_11_fullbase_candidate_v2_raw.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_11/mission_11_fullbase_candidate_v2_raw.png)，并新增 [mission_11_fullbase_candidate_v2_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_fullbase_candidate_v2_review.md)。
+- 复查确认 V2 比 V1 更像“洪都守城 / 三线续气”：中央桥口更像 choke，左中城心主次更清楚，右侧敌压更像贴水边桥头外压；当前尺寸仍为 `1389x1132`，尚未对齐 `1408x1152` 正式主稿标准。V2 现取代 V1，成为第 11 关当前第一顺位候选。HUD 版本号更新到 `Prototype 2.05`。
+- 已基于第 11 关 V2 候选图完成正式锁图链：导出 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_11\mission_11_fullbase_master_v1.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_11/mission_11_fullbase_master_v1.png)、[D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_11\mission_11_fullbase_runtime_v1_704.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_11/mission_11_fullbase_runtime_v1_704.png) 与 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\mission_11\mission_11_alignment_check_v2.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/mission_11/mission_11_alignment_check_v2.png)，并新增 [mission_11_master_lock_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_master_lock_report.md)。
+- 已将第 11 关资源索引切到 `selected_master_pending_visual_qc`：`mission_map_layers.json` 中 Mission 11 现指向锁定主稿、运行底图和 V2 对照图，同时补进待视觉验收口径与 `pending_visual_qc` 标记。并同步更新 [locked_maps_visual_qc_checklist.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_checklist.md)、[locked_maps_visual_qc_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_report.md) 与新版总览 [D:\mingtaizu\ming_tactics_prototype_2026-05-18_06-41-02(1)\ming_tactics_godot\assets\maps\locked_maps_runtime_contact_sheet_v4.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/ming_tactics_godot/assets/maps/locked_maps_runtime_contact_sheet_v4.png)。
+- 已补 Mission 11 锁图状态规则断言：现在测试要求第 11 关指向 `mission_11_fullbase_master_v1.png`、`mission_11_fullbase_runtime_v1_704.png`、`mission_11_alignment_check_v2.png`，并列入 `missions_pending_visual_qc()`。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.06`。
+- 已继续推进第 11 关静态视觉初判：将 Mission 11 从 `pending_visual_qc` 升级为 `ready_to_enable + enabled=true`，让锁定运行底图正式进入 in-game visual QA；当前仍保留 `selected_master_pending_visual_qc`，尚未并入默认正式底图批次。
+- 已同步更新 Mission 11 锁图报告、统一验收报告与测试断言：现在测试要求第 11 关运行底图已启用、`visual_qc_recommendation = ready_to_enable`，且 `missions_ready_to_enable()` 返回 `[11]`。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.07`。
+- 已将第 11 关从待验收锁图推进为默认正式底图：`mission_map_layers.json` 中 Mission 11 现为 `default_runtime_base_enabled / enabled_as_default_formal_base / enabled=true`，测试同步要求 `missions_pending_visual_qc()` 与 `missions_ready_to_enable()` 为空，`missions_default_formal_bases()` 返回 `[2, 3, 5, 6, 7, 8, 10, 11]`。
+- 已同步更新 Mission 11 锁图报告、统一验收报告与实机验收清单：当前默认正式底图批次扩展为第 2、3、5、6、7、8、10、11 关，后续第 11 关只按微修项继续记录。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.08`。
+- 已新增地图-地形合同护栏：默认正式底图批次现在会统一检查运行底图、对照图、主稿引用、terrain spec 地形名、格子边界与 22x18 棋盘尺寸；`main.gd` 的默认底图决策也会先确认这份合同通过，避免后续出现“图已启用、逻辑地形漏同步”的漂移。Godot 规则测试、编辑器加载与游戏启动均通过。
+- 已继续收紧地图-地形合同：合同报告现在会按 terrain spec 图层顺序逐格计算最终逻辑地形直方图，并检查每个声明过的非默认地形都确实落到最终 terrain_grid 中；测试已锁住第 5 关障碍、第 6 关水域/道路/村庄等关键落格，防止图层顺序或地形覆盖把地图身份悄悄盖没。Godot 规则测试通过：`All prototype rule tests passed.`
+- 已继续收紧地图-地形合同到开局站位层：合同现在会检查默认正式底图批次的开局单位是否踩在不可站立地形上，并把失败单位名回传到报告。已修正第 5 关粮仓弓手、第 11 关桥侧水卒的错位开局，并为第 7 关墙头压制位补上两格可站立 `road`，让墙头压力保留、门道仍是唯一主压线。Godot 规则测试、编辑器加载与游戏启动均通过：`All prototype rule tests passed.`
+- 已把下一轮实机复验抓手落地：新增 [mission_05_07_11_runtime_focus_checklist.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_07_11_runtime_focus_checklist.md)，并同步更新 [locked_maps_visual_qc_checklist.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_checklist.md) 与 [locked_maps_visual_qc_report.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/locked_maps_visual_qc_report.md)。现在第 5、7、11 关的短冒烟已经明确到具体格子和口径：第 5 关看仓门是否仍是唯一活口，第 7 关看墙头压制位会不会误读成踩河，第 11 关看桥侧外压位是否仍然贴着 bridge choke 发力。
+- 已完成第 5、7、11 关第一轮静态定点复验：新增 [mission_05_07_11_runtime_focus_review.md](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_07_11_runtime_focus_review.md)，并生成三张复验合成图 [mission_05_runtime_focus_review.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_05_runtime_focus_review.png)、[mission_07_runtime_focus_review.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_07_runtime_focus_review.png)、[mission_11_runtime_focus_review.png](D:/mingtaizu/ming_tactics_prototype_2026-05-18_06-41-02(1)/mission_11_runtime_focus_review.png)。当前结论是三处修正都通过静态复验：第 5 关仓门口径未散，第 7 关墙头压制位不再像踩河，第 11 关桥侧外压位不再像踩水；后续只并入常规试玩微修观察。
+- 已继续把地图-地形合同收紧到运行锚点：新增 `runtime_point_report / blocked_runtime_point_names`，现在除了开局单位，还会检查起手光标、候补站位、援军出生格和撤离终点是否踩在不可站立地形上；Mission 1 也补了专门断言，确认援军和撤离点都被这层合同覆盖。当前项目还没有独立 `trigger_cell` 数据，所以这一步先按真实存在的运行锚点推进。Godot 规则测试通过：`All prototype rule tests passed.`
+- 已把显式事件格接进地图-地形合同：Mission setup base 新增 `event_anchor_cells`，目前先落到第 5、7、11 关的仓门/晒谷场/粮仓内口、墙头/门道、桥口/桥侧外压/右侧敌压这些关键事件点；loader 会把它们转换成 `Vector2i`，合同会继续校验这些格子的地形身份，避免后续改图时把“仓门、门道、桥口”这种真正的战场抓手悄悄改漂。Godot 规则测试、编辑器加载与游戏启动均通过：`All prototype rule tests passed.`
+- 已继续把显式事件格扩到默认正式底图批次的第 6、8、10 关：第 6 关补了桥头/浅滩/对岸码头，第 8 关补了主街/府衙前/街巷民居，第 10 关补了水湾水线/伏兵林/侧腰收口线；地图-地形合同现在会把这几关最关键的“过江、安民、设伏”格子也一并锁住。对应 Mission setup、合同断言和测试已同步更新，Godot 规则测试、编辑器加载与游戏启动均通过：`All prototype rule tests passed.`
+- 已继续把战中对白绑回事件格：Mission setup base 新增 `turn_event_anchor_links`，目前已覆盖第 5、6、7、8、10、11 关，把每条 turn event 明确指向仓门/晒谷场、桥头/浅滩、墙头/门道、主街/府衙、水湾/收口线、桥口/蓝旗这些具体锚点；地图-地形合同现在会检查 event id 是否全挂上、引用的锚点名是否真实存在，避免后续只改文案或只改地图时两边悄悄失联。Godot 规则测试、编辑器加载与游戏启动均通过：`All prototype rule tests passed.`
+- 已继续把关前提示绑回地图锚点：Mission setup base 新增 `threat_forecast_anchor_links / camp_anchor_links`，目前已覆盖第 5、6、7、8、10、11 关；地图-地形合同现在会继续检查 `threat forecast` 的回合键、营帐建议段落键，以及它们引用的锚点名是否真实存在，避免“提示里还在说桥头/门道/水湾，但地图锚点已经改名或漂走”这种软失联。Godot 规则测试、编辑器加载与游戏启动均通过：`All prototype rule tests passed.`
+- 已继续把开场提示绑回地图锚点：Mission setup base 新增 `setup_text_anchor_links`，目前已覆盖第 5、6、7、8、10、11 关，把 `status_text / opening_log` 这两层第一眼提示也明确挂回仓门、桥头、门道、主街、水湾、桥口等具体锚点；地图-地形合同现在会继续检查这两段开场提示的键是否存在、引用的锚点名是否真实存在，避免“状态栏和开场日志还在说桥口/水湾/主街，但地图锚点早已改名或漂走”这种最前排的软失联。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.09`。
+- 已把这条地图锚点合同补回默认正式底图批次里最早启用的第 2、3 关：Mission setup base 现为 Mission 2 新增 `camp_gate / forest_flank / supply_wagon`，为 Mission 3 新增 `vanguard_break / central_line / left_wing / right_wing / command_post`，并同步补齐 turn event、threat forecast、camp advice、status/opening 的锚点链接。地图-地形合同也新增对应地形期望，让“营门/林侧/辎重车后”和“前锋/中线/两翼/号令”这些早期关卡的空间抓手不再只活在文本里。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.10`。
+- 已继续把这条锚点合同补到两张防守型样板图：Mission 4 新增 `gate_tower / upper_gate_lane / riverbank_lane`，Mission 9 新增 `command_axis / drill_ground / barracks`，并同步补齐 turn event、threat forecast、camp advice、status/opening 的锚点链接。地图-地形合同现在也能直接盯住“门楼/河岸/蓝旗前”和“军府中轴/校场/营舍”这些中段关卡的真正战场抓手，避免后续只改文本或只改地形时再度漂移。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.11`。
+- 已把项目版本号改成单一来源：`map_art_rules.gd` 现可直接读取 `mission_map_layers.json` 里的 `version`，`main.gd` 的 HUD 标题行改为动态使用这份共享版本，不再手写 `Prototype x.xx`。同时新增版本一致性测试，确保资源索引版本和 HUD 标题之后不会再各写各的。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.12`。
+- 已把后段四关也接进地图锚点合同：Mission 12 新增 `side_waterlane / flagship_front / outer_ring_ship`，Mission 13 新增 `gate_entry / main_street / side_lane / inner_wall`，Mission 14 新增 `river_line / left_flank / right_flank / central_crossing`，Mission 15 新增 `outer_gate / imperial_way / inner_wall / side_gate`，并同步补齐 turn event、threat forecast、camp advice、status/opening 的锚点链接。现在“侧水道、旗舰前、主街、夹墙、河线、两翼、偏门、御道、内墙”这些后段大战线抓手也都能被规则层逐项盯住，不会再只存在于文案里。Godot 规则测试通过：`All prototype rule tests passed.` 当前共享版本保持 `Prototype 2.12`。
+- 已继续把战斗收束对白绑回地图锚点：Mission setup base 新增 `result_dialogue_anchor_links`，目前已覆盖第 2 到 11 关，把 victory / defeat 这两段结尾对白明确挂回营门、门楼、仓门、桥头、主街、蓝旗等具体战场锚点；地图-地形合同现在会继续检查胜负键是否存在、引用的锚点名是否真实存在，避免“结尾还在说桥口/主街/军府中轴，但地图锚点早已改名或漂走”这种收尾层的软失联。Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.13`。
+- 已把收束对白锚点合同补齐到第 12 到 15 关：鄱阳湖、平江、北伐、大都四关的 victory / defeat 现在也明确挂回旗舰前、侧水道、主街、深城夹墙、河线、两翼、偏门、御道、内墙等关键锚点。对应合同断言已覆盖后段四关，基础数据访问器也新增结果对白断言；Godot 规则测试通过：`All prototype rule tests passed.` HUD 版本号更新到 `Prototype 2.14`。

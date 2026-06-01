@@ -1,0 +1,203 @@
+{
+  "version": "Prototype 2.14",
+  "mode": "per_mission_fullbase_with_optional_layers",
+  "target_size": {
+    "tiles": [
+      22,
+      18
+    ],
+    "tile_size": 32,
+    "pixels": [
+      704,
+      576
+    ],
+    "runtime_pixels": [
+      704,
+      576
+    ],
+    "master_pixels": [
+      1408,
+      1152
+    ],
+    "master_scale": 2
+  },
+  "layer_order": [
+    "base",
+    "water",
+    "roads",
+    "terrain_details",
+    "structures",
+    "atmosphere"
+  ],
+  "season_policy": {
+    "principle": "季节用于叙事和氛围，不改变 terrain_grid 的移动、AI、胜败和地形效果。整图必须仍然让道路、水域、树林、村庄/营寨一眼可辨。",
+    "profiles": {
+      "late_summer": {
+        "label": "夏末",
+        "palette": "偏暖的黄绿、泥土褐、湿润暗绿",
+        "visual_notes": "草木仍茂盛但有尘土和暑气，水面偏深绿，村庄与道路可加入干裂泥地。"
+      },
+      "early_autumn": {
+        "label": "初秋",
+        "palette": "黄绿、麦秆色、浅褐、少量枯叶橙",
+        "visual_notes": "草木开始转黄，农田和营地更干燥，道路边可有落叶但不能遮盖道路边界。"
+      },
+      "late_autumn": {
+        "label": "深秋",
+        "palette": "枯黄、灰褐、暗绿、冷灰水面",
+        "visual_notes": "树木稀疏、田地收割后偏荒凉，适合围城、整军、肃杀气氛。"
+      },
+      "winter": {
+        "label": "冬季",
+        "palette": "冷灰、土褐、少量积雪白、暗蓝水面",
+        "visual_notes": "可有薄雪、霜冻、枯树和冷雾，但雪不能覆盖格子边界或让道路/水域失去辨识。"
+      },
+      "rainy": {
+        "label": "雨季",
+        "palette": "湿泥褐、深绿、低饱和蓝绿",
+        "visual_notes": "水位上涨、泥泞和湿地明显，适合渡口、水战、守城压力；避免画面过暗。"
+      }
+    }
+  },
+  "missions": {
+    "1": {
+      "enabled": true,
+      "name": "乱世求生",
+      "season_id": "late_summer",
+      "redesign_status": "candidate_after_logic_redesign",
+      "concept_reference": "res://assets/maps/mission_01/mission_01_full_ai_v4.png",
+      "scaled_base": "res://assets/maps/mission_01/mission_01_full_ai_v4_704.png",
+      "alignment_check": "res://assets/maps/mission_01/mission_01_alignment_check_v4.png",
+      "notes": "V4 基于重构后的逃生型逻辑地形生成：左侧破村、弯曲逃生路、右下溪流/湿地边界、两块林地均可读。已启用为第 1 关游戏内底图，继续等待实机可读性微调。",
+      "layers": [
+        {
+          "name": "base",
+          "path": "res://assets/maps/mission_01/layers_v4/base.png"
+        },
+        {
+          "name": "water",
+          "path": "res://assets/maps/mission_01/layers_v4/water.png"
+        },
+        {
+          "name": "roads",
+          "path": "res://assets/maps/mission_01/layers_v4/roads.png"
+        },
+        {
+          "name": "structures",
+          "path": "res://assets/maps/mission_01/layers_v4/structures.png"
+        },
+        {
+          "name": "details",
+          "path": "res://assets/maps/mission_01/layers_v4/details.png"
+        },
+        {
+          "name": "atmosphere",
+          "path": "res://assets/maps/mission_01/layers_v4/atmosphere.png"
+        }
+      ]
+    },
+    "2": {
+      "enabled": true,
+      "name": "投身濠州",
+      "season_id": "early_autumn",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_02/mission_02_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_02/mission_02_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_02/mission_02_alignment_check_v2.png",
+      "notes": "第 2 关现已锁定新版营寨对峙主稿：以 V6 微调版导出 1408x1152 主稿与 704x576 运行底图。蓝旗营心已进一步提亮，并已转为当前默认正式底图批次。",
+      "layers": []
+    },
+    "3": {
+      "enabled": true,
+      "name": "濠州整军",
+      "season_id": "early_autumn",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_03/mission_03_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_03/mission_03_fullbase_runtime_v2_704.png",
+      "alignment_check": "res://assets/maps/mission_03/mission_03_alignment_check_v3.png",
+      "notes": "第 3 关现已锁定新版河滩整军主稿：以 candidate_v2 为基础导出 1408x1152 主稿与 704x576 运行底图，并沿用同步后的 terrain spec。现已转为当前默认正式底图批次。",
+      "layers": []
+    },
+    "5": {
+      "enabled": true,
+      "name": "和州取粮",
+      "season_id": "late_autumn",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_05/mission_05_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_05/mission_05_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_05/mission_05_alignment_check_v2.png",
+      "notes": "第 5 关现已锁定新版粮仓夺取主稿：基于当前第一顺位候选图导出 1408x1152 主稿与 704x576 运行底图，延续既有 terrain spec 与 alignment 骨架。现已转为当前默认正式底图批次。",
+      "layers": []
+    },
+    "6": {
+      "enabled": true,
+      "name": "采石渡口",
+      "season_id": "rainy",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_06/mission_06_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_06/mission_06_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_06/mission_06_alignment_check_v2.png",
+      "notes": "第 6 关现已锁定新版抢渡主稿：基于候选图微调版导出 1408x1152 主稿与 704x576 运行底图，保留桥头、浅滩、码头三层过法与既有 terrain spec 骨架。桥头主入口已进一步压稳，现已转为当前默认正式底图批次。",
+      "layers": []
+    },
+    "7": {
+      "enabled": true,
+      "name": "集庆城外",
+      "season_id": "winter",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_07/mission_07_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_07/mission_07_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_07/mission_07_alignment_check_v2.png",
+      "notes": "第 7 关现已锁定新版攻城主稿：基于候选图微调版导出 1408x1152 主稿与 704x576 运行底图，保留护城河、门道、城墙、门楼和墙头压制位这条攻城层次骨架。左侧逼近区已补厚，现已转为当前默认正式底图批次。",
+      "layers": []
+    },
+    "8": {
+      "enabled": true,
+      "name": "应天安民",
+      "season_id": "late_autumn",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_08/mission_08_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_08/mission_08_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_08/mission_08_alignment_check_v1.png",
+      "notes": "第 8 关现已锁定新版城内安民主稿：以 V4 候选图为基础导出 1408x1152 主稿与 704x576 运行底图，主街、府衙和街口军纪这条安民主线已经成立；当前已转为默认正式底图批次。",
+      "layers": []
+    },
+    "10": {
+      "enabled": true,
+      "name": "龙湾设伏",
+      "season_id": "rainy",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_10/mission_10_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_10/mission_10_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_10/mission_10_alignment_check_v2.png",
+      "notes": "第 10 关现已基于 V2 候选图导出 1408x1152 主稿与 704x576 运行底图：芦苇水湾口袋、左侧伏兵营、下方侧腰收口和右侧水寨退路均成立；当前已转为默认正式底图批次。",
+      "layers": []
+    },
+    "11": {
+      "enabled": true,
+      "name": "洪都驰援",
+      "season_id": "rainy",
+      "redesign_status": "default_runtime_base_enabled",
+      "visual_qc_recommendation": "enabled_as_default_formal_base",
+      "concept_reference": "res://assets/maps/mission_11/mission_11_fullbase_master_v1.png",
+      "scaled_base": "res://assets/maps/mission_11/mission_11_fullbase_runtime_v1_704.png",
+      "alignment_check": "res://assets/maps/mission_11/mission_11_alignment_check_v2.png",
+      "notes": "第 11 关现已基于 candidate_v2 导出 1408x1152 主稿、704x576 运行底图与 V2 对照图：桥口 choke、左中城心和右侧敌压都已成立。首轮静态/实机 visual QA 已收口，当前已转为默认正式底图批次；后续仅按微修项继续记录。",
+      "layers": []
+    }
+  },
+  "requirements": [
+    "每关整图先按 22x18 棋盘的 2x 主稿标准生成或重绘，本项目当前主稿标准为 1408x1152。",
+    "当前运行底图仍为 704x576，用于保持现有 22x18 / 32x32 逻辑格与对照检查稳定。",
+    "逻辑地形仍由 terrain_grid 决定，美术层只负责显示。",
+    "PNG 分层必须与棋盘像素边界对齐，不能改变单位、移动、攻击和 AI 逻辑。",
+    "正式启用前先在预览层验收单位可读性、范围覆盖可读性和旗帜目标可读性。"
+  ]
+}

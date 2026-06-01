@@ -1,0 +1,38 @@
+{
+  "version": "Prototype 0.67",
+  "style_reference": {
+    "name": "hongdu_battlefield_style_reference_v1",
+    "path": "res://assets/concepts/hongdu_battlefield_style_reference_v1.png",
+    "purpose": "整体战场风格基准图，用于提取明初战场地形色调、材质和构图语言。"
+  },
+  "workflow": [
+    "先生成整体战场风格基准图。",
+    "从整体图中裁出 128x128 地形参考块。",
+    "将参考块缩放或重绘为 64x64 实验瓦片。",
+    "通过 TileMapLayer 预览层验收可读性。",
+    "验收通过后再制作可拼接正式瓦片并替换默认底图。"
+  ],
+  "reference_crops": {
+    "plain": "res://assets/concepts/tile_reference_crops/plain_reference_128.png",
+    "forest": "res://assets/concepts/tile_reference_crops/forest_reference_128.png",
+    "water": "res://assets/concepts/tile_reference_crops/water_reference_128.png",
+    "road": "res://assets/concepts/tile_reference_crops/road_reference_128.png",
+    "city": "res://assets/concepts/tile_reference_crops/city_reference_128.png",
+    "camp": "res://assets/concepts/tile_reference_crops/camp_reference_128.png",
+    "village": "res://assets/concepts/tile_reference_crops/village_reference_128.png"
+  },
+  "experimental_tiles": {
+    "plain": "res://assets/tiles_ai_experimental/plain_ai_v1.png",
+    "forest": "res://assets/tiles_ai_experimental/forest_ai_v1.png",
+    "water": "res://assets/tiles_ai_experimental/water_ai_v1.png",
+    "road": "res://assets/tiles_ai_experimental/road_ai_v1.png",
+    "city": "res://assets/tiles_ai_experimental/city_ai_v1.png",
+    "camp": "res://assets/tiles_ai_experimental/camp_ai_v1.png",
+    "village": "res://assets/tiles_ai_experimental/village_ai_v1.png"
+  },
+  "notes": [
+    "当前实验瓦片来自整体图裁切，不保证四边无缝。",
+    "正式瓦片需要按边缘拼接规则重绘，或使用专门的无缝纹理生成流程。",
+    "道路、河岸、城墙等需要额外制作连接件，不能只靠单张基础 tile。"
+  ]
+}

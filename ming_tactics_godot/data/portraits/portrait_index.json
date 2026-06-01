@@ -1,0 +1,268 @@
+{
+  "朱元璋": {
+    "default": "初期",
+    "aliases": ["朱重八", "吴王", "太祖"],
+    "stages": {
+      "初期": {
+        "face": "res://assets/faces/朱元璋_初期.jpg",
+        "thumb": "res://assets/faces/thumb/朱元璋_初期.png"
+      },
+      "中期": {
+        "face": "res://assets/faces/朱元璋_中期.jpg",
+        "thumb": "res://assets/faces/thumb/朱元璋_中期.png"
+      },
+      "后期": {
+        "face": "res://assets/faces/朱元璋_后期.jpg",
+        "thumb": "res://assets/faces/thumb/朱元璋_后期.png"
+      },
+      "终局": {
+        "face": "res://assets/faces/朱元璋_终局.jpg",
+        "thumb": "res://assets/faces/thumb/朱元璋_终局.png"
+      }
+    }
+  },
+  "汤和": {
+    "default": "初期",
+    "aliases": [],
+    "stages": {
+      "初期": {
+        "face": "res://assets/faces/汤和_初期.jpg",
+        "thumb": "res://assets/faces/thumb/汤和_初期.png"
+      },
+      "后期": {
+        "face": "res://assets/faces/汤和_后期.jpg",
+        "thumb": "res://assets/faces/thumb/汤和_后期.png"
+      }
+    }
+  },
+  "徐达": {
+    "default": "v1",
+    "aliases": [],
+    "stages": {
+      "v1": {
+        "face": "res://assets/faces/徐达_v1.jpg",
+        "thumb": "res://assets/faces/thumb/徐达_v1.png"
+      },
+      "v2": {
+        "face": "res://assets/faces/徐达_v2.jpg",
+        "thumb": "res://assets/faces/thumb/徐达_v2.png"
+      },
+      "v3": {
+        "face": "res://assets/faces/徐达_v3.jpg",
+        "thumb": "res://assets/faces/thumb/徐达_v3.png"
+      },
+      "v4": {
+        "face": "res://assets/faces/徐达_v4.jpg",
+        "thumb": "res://assets/faces/thumb/徐达_v4.png"
+      }
+    }
+  },
+  "常遇春": {
+    "default": "初期",
+    "aliases": [],
+    "stages": {
+      "初期": {
+        "face": "res://assets/faces/常遇春_初期.jpg",
+        "thumb": "res://assets/faces/thumb/常遇春_初期.png"
+      },
+      "中期": {
+        "face": "res://assets/faces/常遇春_中期.jpg",
+        "thumb": "res://assets/faces/thumb/常遇春_中期.png"
+      }
+    }
+  },
+  "朱文正": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/朱文正.jpg",
+        "thumb": "res://assets/faces/thumb/朱文正.png"
+      }
+    }
+  },
+  "邓愈": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/邓愈.jpg",
+        "thumb": "res://assets/faces/thumb/邓愈.png"
+      }
+    }
+  },
+  "刘伯温": {
+    "default": "中期",
+    "aliases": ["刘基"],
+    "stages": {
+      "中期": {
+        "face": "res://assets/faces/刘伯温_中期.jpg",
+        "thumb": "res://assets/faces/thumb/刘伯温_中期.png"
+      },
+      "后期": {
+        "face": "res://assets/faces/刘伯温_后期.jpg",
+        "thumb": "res://assets/faces/thumb/刘伯温_后期.png"
+      }
+    }
+  },
+  "李善长": {
+    "default": "中期",
+    "aliases": [],
+    "stages": {
+      "中期": {
+        "face": "res://assets/faces/李善长_中期.jpg",
+        "thumb": "res://assets/faces/thumb/李善长_中期.png"
+      },
+      "后期": {
+        "face": "res://assets/faces/李善长_后期.jpg",
+        "thumb": "res://assets/faces/thumb/李善长_后期.png"
+      }
+    }
+  },
+  "陈友谅": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/陈友谅.jpg",
+        "thumb": "res://assets/faces/thumb/陈友谅.png"
+      }
+    }
+  },
+  "张定边": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/张定边.jpg",
+        "thumb": "res://assets/faces/thumb/张定边.png"
+      }
+    }
+  },
+  "郭子兴": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/郭子兴.jpg",
+        "thumb": "res://assets/faces/thumb/郭子兴.png"
+      }
+    }
+  },
+  "马皇后": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/马皇后.jpg",
+        "thumb": "res://assets/faces/thumb/马皇后.png"
+      }
+    }
+  },
+  "沐英": {
+    "default": "初期",
+    "aliases": [],
+    "stages": {
+      "初期": {
+        "face": "res://assets/faces/沐英_初期.jpg",
+        "thumb": "res://assets/faces/thumb/沐英_初期.png"
+      },
+      "中期": {
+        "face": "res://assets/faces/沐英_中期.jpg",
+        "thumb": "res://assets/faces/thumb/沐英_中期.png"
+      },
+      "后期": {
+        "face": "res://assets/faces/沐英_后期.jpg",
+        "thumb": "res://assets/faces/thumb/沐英_后期.png"
+      }
+    }
+  },
+  "李文忠": {
+    "default": "中期",
+    "aliases": [],
+    "stages": {
+      "中期": {
+        "face": "res://assets/faces/李文忠_中期.jpg",
+        "thumb": "res://assets/faces/thumb/李文忠_中期.png"
+      },
+      "后期": {
+        "face": "res://assets/faces/李文忠_后期.jpg",
+        "thumb": "res://assets/faces/thumb/李文忠_后期.png"
+      }
+    }
+  },
+  "蓝玉": {
+    "default": "后期",
+    "aliases": [],
+    "stages": {
+      "后期": {
+        "face": "res://assets/faces/蓝玉_后期.jpg",
+        "thumb": "res://assets/faces/thumb/蓝玉_后期.png"
+      },
+      "终局": {
+        "face": "res://assets/faces/蓝玉_终局.jpg",
+        "thumb": "res://assets/faces/thumb/蓝玉_终局.png"
+      }
+    }
+  },
+  "冯胜": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/冯胜.jpg",
+        "thumb": "res://assets/faces/thumb/冯胜.png"
+      }
+    }
+  },
+  "傅友德": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/傅友德.jpg",
+        "thumb": "res://assets/faces/thumb/傅友德.png"
+      }
+    }
+  },
+  "俞通海": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/俞通海.jpg",
+        "thumb": "res://assets/faces/thumb/俞通海.png"
+      }
+    }
+  },
+  "朱升": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/朱升.jpg",
+        "thumb": "res://assets/faces/thumb/朱升.png"
+      }
+    }
+  },
+  "张士诚": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/张士诚.jpg",
+        "thumb": "res://assets/faces/thumb/张士诚.png"
+      }
+    }
+  },
+  "王保保": {
+    "default": "默认",
+    "aliases": [],
+    "stages": {
+      "默认": {
+        "face": "res://assets/faces/王保保.jpg",
+        "thumb": "res://assets/faces/thumb/王保保.png"
+      }
+    }
+  }
+}

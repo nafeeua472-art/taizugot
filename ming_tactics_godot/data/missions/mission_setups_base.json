@@ -1,0 +1,533 @@
+{
+  "1": {
+    "has_flags": false,
+    "player_flag_cell": [-1, -1],
+    "enemy_flag_cell": [-1, -1],
+    "optional_survivor_goal": 0,
+    "deployment_limit": 0,
+    "cursor_cell": [3, 7],
+    "status_text": "第 1 关：乱世求生。破村中汤和负伤，护着乡民冲过前方卡口，沿田埂奔向溪桥。",
+    "opening_log": "战斗开始：破村已乱，前方卡口只有两名流寇拦路，但上方追兵很快会压到田埂。朱元璋与汤和护着乡民沿田埂撤离；乡民会自行前进，若被追兵贴身便会停步。初始军心 2 点，可使用一次稳住阵脚。"
+  },
+  "2": {
+    "has_flags": true,
+    "player_flag_cell": [3, 8],
+    "enemy_flag_cell": [18, 8],
+    "optional_survivor_goal": 4,
+    "deployment_limit": 0,
+    "cursor_cell": [2, 8],
+    "event_anchor_cells": {
+      "camp_gate_cell": [18, 11],
+      "forest_flank_cell": [8, 5],
+      "supply_wagon_cell": [17, 7]
+    },
+    "turn_event_anchor_links": {
+      "m2_turn_2_flag_pressure": ["player_flag_cell", "camp_gate_cell", "forest_flank_cell"],
+      "m2_turn_3_hearts_unsettled": ["player_flag_cell", "enemy_flag_cell", "supply_wagon_cell"],
+      "m2_turn_4_open_the_camp_gate": ["player_flag_cell", "camp_gate_cell", "enemy_flag_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["player_flag_cell", "camp_gate_cell", "forest_flank_cell"],
+      "2": ["enemy_flag_cell", "camp_gate_cell", "player_flag_cell"],
+      "3": ["camp_gate_cell", "enemy_flag_cell", "player_flag_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["player_flag_cell", "camp_gate_cell", "forest_flank_cell", "enemy_flag_cell"],
+      "deployment_advice": ["player_flag_cell", "camp_gate_cell", "forest_flank_cell", "enemy_flag_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["player_flag_cell", "camp_gate_cell", "forest_flank_cell", "enemy_flag_cell"],
+      "opening_log": ["player_flag_cell", "camp_gate_cell", "forest_flank_cell", "supply_wagon_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["enemy_flag_cell", "camp_gate_cell", "player_flag_cell"],
+      "defeat": ["player_flag_cell", "camp_gate_cell", "enemy_flag_cell"]
+    },
+    "status_text": "第 2 关：投身濠州。先稳蓝旗营心和营门人心，再沿营门与林侧压红旗。",
+    "opening_log": "濠州先争的不是多杀几人，而是蓝旗营心、营门去路和辎重车后那口人心。营门这口气若站不住，人就先散；若能借林地侧切红旗，这支小队才算真在濠州立住脚。"
+  },
+  "3": {
+    "has_flags": false,
+    "player_flag_cell": [-1, -1],
+    "enemy_flag_cell": [-1, -1],
+    "optional_survivor_goal": 4,
+    "deployment_limit": 0,
+    "cursor_cell": [3, 8],
+    "event_anchor_cells": {
+      "vanguard_break_cell": [10, 6],
+      "central_line_cell": [10, 9],
+      "left_wing_cell": [4, 8],
+      "right_wing_cell": [17, 9],
+      "command_post_cell": [10, 4]
+    },
+    "turn_event_anchor_links": {
+      "m3_turn_2_new_generals": ["vanguard_break_cell", "central_line_cell", "left_wing_cell", "right_wing_cell"],
+      "m3_turn_3_order_takes_shape": ["vanguard_break_cell", "central_line_cell", "command_post_cell"],
+      "m3_turn_4_hold_the_line": ["vanguard_break_cell", "central_line_cell", "left_wing_cell", "right_wing_cell", "command_post_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["vanguard_break_cell", "central_line_cell", "command_post_cell"],
+      "3": ["vanguard_break_cell", "central_line_cell", "left_wing_cell", "right_wing_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["vanguard_break_cell", "central_line_cell", "left_wing_cell", "right_wing_cell", "command_post_cell"],
+      "deployment_advice": ["vanguard_break_cell", "left_wing_cell", "right_wing_cell", "command_post_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["vanguard_break_cell", "central_line_cell", "left_wing_cell", "right_wing_cell", "command_post_cell"],
+      "opening_log": ["vanguard_break_cell", "central_line_cell", "left_wing_cell", "right_wing_cell", "command_post_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["central_line_cell", "left_wing_cell", "right_wing_cell", "command_post_cell"],
+      "defeat": ["vanguard_break_cell", "central_line_cell", "command_post_cell"]
+    },
+    "status_text": "第 3 关：濠州整军。先稳中线、两翼和号令，再让徐达开阵压住前线。",
+    "opening_log": "濠州整军先要开的不是火气，而是中线、两翼和号令这口阵气。徐达请战顶前；中线若站不住、两翼若压不开，这支义军就还只是一群人。"
+  },
+  "4": {
+    "has_flags": true,
+    "player_flag_cell": [4, 8],
+    "enemy_flag_cell": [18, 8],
+    "optional_survivor_goal": 4,
+    "deployment_limit": 0,
+    "cursor_cell": [4, 8],
+    "event_anchor_cells": {
+      "gate_tower_cell": [8, 8],
+      "upper_gate_lane_cell": [15, 7],
+      "riverbank_lane_cell": [13, 10]
+    },
+    "turn_event_anchor_links": {
+      "m4_turn_3_hold_gate": ["gate_tower_cell", "riverbank_lane_cell", "player_flag_cell"],
+      "m4_turn_4_city_trust": ["gate_tower_cell", "player_flag_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["gate_tower_cell", "riverbank_lane_cell", "player_flag_cell"],
+      "2": ["upper_gate_lane_cell", "player_flag_cell"],
+      "3": ["gate_tower_cell", "player_flag_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["gate_tower_cell", "riverbank_lane_cell", "player_flag_cell"],
+      "deployment_advice": ["player_flag_cell", "upper_gate_lane_cell", "riverbank_lane_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["gate_tower_cell", "riverbank_lane_cell", "player_flag_cell"],
+      "opening_log": ["gate_tower_cell", "riverbank_lane_cell", "player_flag_cell", "upper_gate_lane_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["gate_tower_cell", "riverbank_lane_cell", "player_flag_cell"],
+      "defeat": ["player_flag_cell", "gate_tower_cell", "riverbank_lane_cell"]
+    },
+    "status_text": "第 4 关：滁州保卫战。先守门楼、河岸和蓝旗前那口信任，别让侧路先被冲穿。",
+    "opening_log": "滁州先守的不是一面旗，而是门楼、河岸和城里那口信任。元军沿城门大道和侧路一齐压上；只要门楼前蓝旗和河岸缺口续住气，这座城才会真的把门交给义军。"
+  },
+  "5": {
+    "has_flags": true,
+    "player_flag_cell": [3, 9],
+    "enemy_flag_cell": [18, 9],
+    "optional_survivor_goal": 4,
+    "deployment_limit": 5,
+    "cursor_cell": [3, 9],
+    "event_anchor_cells": {
+      "granary_gate_cell": [15, 9],
+      "drying_yard_cell": [13, 9],
+      "granary_inner_cell": [16, 9]
+    },
+    "turn_event_anchor_links": {
+      "m5_turn_2_grain_pressure": ["drying_yard_cell", "granary_gate_cell"],
+      "m5_turn_3_hungry_army": ["granary_gate_cell", "granary_inner_cell"],
+      "m5_turn_4_hold_the_granary": ["granary_gate_cell", "drying_yard_cell", "granary_inner_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["drying_yard_cell", "granary_gate_cell"],
+      "2": ["granary_gate_cell", "drying_yard_cell"],
+      "3": ["granary_gate_cell", "drying_yard_cell", "granary_inner_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["drying_yard_cell", "granary_gate_cell", "granary_inner_cell"],
+      "deployment_advice": ["drying_yard_cell", "granary_gate_cell", "enemy_flag_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["granary_gate_cell", "drying_yard_cell", "granary_inner_cell"],
+      "opening_log": ["granary_gate_cell", "drying_yard_cell", "granary_inner_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["granary_gate_cell", "drying_yard_cell", "granary_inner_cell"],
+      "defeat": ["granary_gate_cell", "drying_yard_cell", "granary_inner_cell"]
+    },
+    "status_text": "第 5 关：和州取粮。先开仓门、压晒谷场，把后头那口补给气抢回来。",
+    "opening_log": "和州先抢的不是红旗名头，而是仓门、晒谷场和后头那口补给气。仓门不开、晒谷场不松，再多的人也只会在粮车外头干耗。"
+  },
+  "6": {
+    "has_flags": true,
+    "player_flag_cell": [3, 10],
+    "enemy_flag_cell": [18, 7],
+    "optional_survivor_goal": 4,
+    "deployment_limit": 5,
+    "cursor_cell": [3, 10],
+    "event_anchor_cells": {
+      "bridgehead_cell": [10, 8],
+      "shallows_crossing_cell": [13, 11],
+      "opposite_wharf_cell": [17, 8]
+    },
+    "turn_event_anchor_links": {
+      "m6_turn_2_crossing_pressure": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"],
+      "m6_turn_3_beyond_the_river": ["bridgehead_cell", "opposite_wharf_cell"],
+      "m6_turn_4_foothold_beyond_the_river": ["shallows_crossing_cell", "opposite_wharf_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"],
+      "2": ["bridgehead_cell", "shallows_crossing_cell"],
+      "3": ["bridgehead_cell", "opposite_wharf_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"],
+      "deployment_advice": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"],
+      "opening_log": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["bridgehead_cell", "shallows_crossing_cell", "opposite_wharf_cell"],
+      "defeat": ["bridgehead_cell", "opposite_wharf_cell", "shallows_crossing_cell"]
+    },
+    "status_text": "第 6 关：采石渡口。先踩桥头、浅滩和码头，别让过江这口气断在水口。",
+    "opening_log": "采石先踩的不是一面旗，而是桥头、浅滩和码头这三层渡口。脚不过江，手里有粮也还是守在这一岸；只有先稳桥头，再借浅滩前压，义军才真有渡江资格。"
+  },
+  "7": {
+    "has_flags": true,
+    "player_flag_cell": [3, 9],
+    "enemy_flag_cell": [18, 8],
+    "optional_survivor_goal": 4,
+    "deployment_limit": 5,
+    "cursor_cell": [3, 9],
+    "event_anchor_cells": {
+      "wallhead_upper_cell": [16, 6],
+      "gate_lane_cell": [17, 8],
+      "wallhead_lower_cell": [16, 10]
+    },
+    "turn_event_anchor_links": {
+      "m7_turn_2_gate_pressure": ["wallhead_upper_cell", "gate_lane_cell", "wallhead_lower_cell"],
+      "m7_turn_3_city_before_us": ["gate_lane_cell"],
+      "m7_turn_4_break_the_gate": ["wallhead_upper_cell", "gate_lane_cell", "wallhead_lower_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["wallhead_upper_cell", "gate_lane_cell", "wallhead_lower_cell"],
+      "2": ["gate_lane_cell", "wallhead_upper_cell"],
+      "3": ["gate_lane_cell", "wallhead_upper_cell", "wallhead_lower_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["gate_lane_cell", "wallhead_upper_cell", "wallhead_lower_cell"],
+      "deployment_advice": ["gate_lane_cell", "wallhead_upper_cell", "wallhead_lower_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["wallhead_upper_cell", "gate_lane_cell", "wallhead_lower_cell"],
+      "opening_log": ["wallhead_upper_cell", "gate_lane_cell", "wallhead_lower_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["gate_lane_cell", "wallhead_upper_cell", "wallhead_lower_cell"],
+      "defeat": ["gate_lane_cell", "wallhead_upper_cell", "wallhead_lower_cell"]
+    },
+    "status_text": "第 7 关：集庆城外。先清墙头、贴门道，续住墙下那口攻城气。",
+    "opening_log": "集庆先开的不是城门名头，而是护城河、门道和墙下那口攻城气。谁在河边散成一团，谁就会被墙头压住；只有先清墙头、再贴门道，这座大城才会真露出门缝。"
+  },
+  "8": {
+    "has_flags": true,
+    "player_flag_cell": [3, 10],
+    "enemy_flag_cell": [18, 8],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [3, 10],
+    "event_anchor_cells": {
+      "main_street_cell": [9, 8],
+      "yamen_front_cell": [17, 8],
+      "residential_order_cell": [7, 11]
+    },
+    "turn_event_anchor_links": {
+      "m8_turn_2_order_first": ["yamen_front_cell", "main_street_cell"],
+      "m8_turn_3_city_breathes": ["main_street_cell", "residential_order_cell"],
+      "m8_turn_4_people_reopen_doors": ["residential_order_cell", "main_street_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["yamen_front_cell", "main_street_cell", "residential_order_cell"],
+      "2": ["main_street_cell", "residential_order_cell"],
+      "3": ["main_street_cell", "residential_order_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["yamen_front_cell", "main_street_cell", "residential_order_cell"],
+      "deployment_advice": ["yamen_front_cell", "main_street_cell", "residential_order_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["yamen_front_cell", "main_street_cell", "residential_order_cell"],
+      "opening_log": ["yamen_front_cell", "main_street_cell", "residential_order_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["yamen_front_cell", "main_street_cell", "residential_order_cell"],
+      "defeat": ["main_street_cell", "residential_order_cell", "yamen_front_cell"]
+    },
+    "status_text": "第 8 关：应天安民。先镇府衙、主街和街巷军纪，别让城心再乱起来。",
+    "opening_log": "应天先稳的不是一条街，而是府衙、主街和街巷里那口城心气。只有先把府衙镇住、把街口军纪立住，老百姓才敢信这支军能治城。"
+  },
+  "9": {
+    "has_flags": true,
+    "player_flag_cell": [5, 9],
+    "enemy_flag_cell": [18, 9],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [5, 9],
+    "event_anchor_cells": {
+      "command_axis_cell": [10, 9],
+      "drill_ground_cell": [13, 7],
+      "barracks_cell": [14, 10]
+    },
+    "turn_event_anchor_links": {
+      "m9_turn_2_hold_yamen": ["player_flag_cell", "drill_ground_cell", "command_axis_cell", "barracks_cell"],
+      "m9_turn_3_rules_take_root": ["command_axis_cell", "player_flag_cell"],
+      "m9_turn_4_discipline_holds": ["player_flag_cell", "drill_ground_cell", "command_axis_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["player_flag_cell", "command_axis_cell", "drill_ground_cell"],
+      "2": ["barracks_cell", "drill_ground_cell", "player_flag_cell"],
+      "3": ["player_flag_cell", "drill_ground_cell", "command_axis_cell", "barracks_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["player_flag_cell", "command_axis_cell", "drill_ground_cell", "barracks_cell"],
+      "deployment_advice": ["player_flag_cell", "command_axis_cell", "drill_ground_cell", "barracks_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["player_flag_cell", "command_axis_cell", "drill_ground_cell", "barracks_cell"],
+      "opening_log": ["player_flag_cell", "command_axis_cell", "drill_ground_cell", "barracks_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["player_flag_cell", "command_axis_cell", "drill_ground_cell", "barracks_cell"],
+      "defeat": ["player_flag_cell", "command_axis_cell", "drill_ground_cell", "barracks_cell"]
+    },
+    "status_text": "第 9 关：应天整军。先守军府、校场和营舍秩序，别让蓝旗后头的号令断掉。",
+    "opening_log": "应天整军先守的不是一面蓝旗，而是军府、校场和营舍这一整口秩序。蓝旗能守一时，规矩得一路压进营舍；只有让号令不断、两翼不乱，这支军才算真立下法度。"
+  },
+  "10": {
+    "has_flags": true,
+    "player_flag_cell": [3, 10],
+    "enemy_flag_cell": [18, 8],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [3, 10],
+    "event_anchor_cells": {
+      "bay_waterline_cell": [9, 8],
+      "ambush_woods_cell": [6, 7],
+      "cutoff_lane_cell": [15, 10]
+    },
+    "turn_event_anchor_links": {
+      "m10_turn_2_longwan_ambush": ["bay_waterline_cell", "cutoff_lane_cell"],
+      "m10_turn_3_close_the_pocket": ["bay_waterline_cell", "cutoff_lane_cell"],
+      "m10_turn_4_break_the_waterline": ["bay_waterline_cell", "cutoff_lane_cell", "enemy_flag_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["bay_waterline_cell", "cutoff_lane_cell"],
+      "2": ["cutoff_lane_cell", "enemy_flag_cell"],
+      "3": ["bay_waterline_cell", "cutoff_lane_cell", "enemy_flag_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["bay_waterline_cell", "ambush_woods_cell", "cutoff_lane_cell"],
+      "deployment_advice": ["ambush_woods_cell", "cutoff_lane_cell", "enemy_flag_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["bay_waterline_cell", "ambush_woods_cell", "cutoff_lane_cell"],
+      "opening_log": ["bay_waterline_cell", "ambush_woods_cell", "cutoff_lane_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["bay_waterline_cell", "cutoff_lane_cell", "enemy_flag_cell"],
+      "defeat": ["bay_waterline_cell", "ambush_woods_cell", "cutoff_lane_cell"]
+    },
+    "status_text": "第 10 关：龙湾设伏。先别硬拼，把陈军送进水湾，再借伏兵林和侧腰一口收死。",
+    "opening_log": "龙湾先不是硬拼，而是把陈军送进芦苇水湾，再借伏兵林和侧腰一口收死。正面若先亮刀，这场设伏就白布了。"
+  },
+  "11": {
+    "has_flags": true,
+    "player_flag_cell": [5, 10],
+    "enemy_flag_cell": [18, 10],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [5, 10],
+    "event_anchor_cells": {
+      "bridge_choke_cell": [11, 9],
+      "bridge_front_pressure_cell": [12, 8],
+      "east_pressure_lane_cell": [16, 10]
+    },
+    "turn_event_anchor_links": {
+      "m11_turn_2_hongdu_bridge": ["bridge_choke_cell", "bridge_front_pressure_cell", "east_pressure_lane_cell", "player_flag_cell"],
+      "m11_turn_3_hold_the_three_breaths": ["bridge_choke_cell", "east_pressure_lane_cell", "player_flag_cell"],
+      "m11_turn_4_city_still_breathes": ["bridge_choke_cell", "east_pressure_lane_cell", "player_flag_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["bridge_choke_cell", "east_pressure_lane_cell", "player_flag_cell"],
+      "2": ["bridge_choke_cell", "player_flag_cell"],
+      "3": ["bridge_choke_cell", "east_pressure_lane_cell", "player_flag_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["bridge_choke_cell", "bridge_front_pressure_cell", "east_pressure_lane_cell", "player_flag_cell"],
+      "deployment_advice": ["bridge_choke_cell", "east_pressure_lane_cell", "player_flag_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["bridge_choke_cell", "bridge_front_pressure_cell", "player_flag_cell"],
+      "opening_log": ["bridge_choke_cell", "bridge_front_pressure_cell", "player_flag_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["bridge_choke_cell", "bridge_front_pressure_cell", "player_flag_cell"],
+      "defeat": ["player_flag_cell", "bridge_choke_cell", "bridge_front_pressure_cell"]
+    },
+    "status_text": "第 11 关：洪都驰援。先守桥口、湖汊、城心三口气，别让陈军顺水灌进门楼。",
+    "opening_log": "洪都先守的不是一座门楼，而是桥口、湖汊、城心这三口气。哪一口先漏，陈军就会顺着水网灌进城里。"
+  },
+  "12": {
+    "has_flags": true,
+    "player_flag_cell": [3, 9],
+    "enemy_flag_cell": [18, 9],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [3, 9],
+    "event_anchor_cells": {
+      "side_waterlane_cell": [9, 9],
+      "flagship_front_cell": [16, 8],
+      "outer_ring_ship_cell": [14, 12]
+    },
+    "turn_event_anchor_links": {
+      "m12_turn_2_fire_attack": ["side_waterlane_cell", "flagship_front_cell"],
+      "m12_turn_3_lock_the_flagship": ["side_waterlane_cell", "outer_ring_ship_cell", "flagship_front_cell"],
+      "m12_turn_4_firestorm": ["side_waterlane_cell", "flagship_front_cell", "outer_ring_ship_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["side_waterlane_cell", "flagship_front_cell", "outer_ring_ship_cell"],
+      "2": ["flagship_front_cell", "outer_ring_ship_cell", "side_waterlane_cell"],
+      "3": ["flagship_front_cell", "side_waterlane_cell", "outer_ring_ship_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["side_waterlane_cell", "outer_ring_ship_cell", "flagship_front_cell"],
+      "deployment_advice": ["player_flag_cell", "side_waterlane_cell", "outer_ring_ship_cell", "flagship_front_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["side_waterlane_cell", "flagship_front_cell", "outer_ring_ship_cell"],
+      "opening_log": ["side_waterlane_cell", "flagship_front_cell", "outer_ring_ship_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["flagship_front_cell", "side_waterlane_cell", "outer_ring_ship_cell"],
+      "defeat": ["side_waterlane_cell", "flagship_front_cell", "outer_ring_ship_cell"]
+    },
+    "status_text": "第 12 关：鄱阳湖决战。先让廖永忠压住侧水道，再把焦立的火龙枪和火攻送到陈友谅脸前。",
+    "opening_log": "鄱阳湖先争的不是斩将，而是廖永忠能否压住侧水道，好让焦立的火龙枪贴到陈友谅旗舰前。"
+  },
+  "13": {
+    "has_flags": true,
+    "player_flag_cell": [3, 9],
+    "enemy_flag_cell": [18, 9],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [3, 9],
+    "event_anchor_cells": {
+      "gate_entry_cell": [4, 9],
+      "main_street_cell": [10, 9],
+      "side_lane_cell": [16, 7],
+      "inner_wall_cell": [14, 12]
+    },
+    "turn_event_anchor_links": {
+      "m13_turn_2_gate_push": ["gate_entry_cell", "main_street_cell", "side_lane_cell"],
+      "m13_turn_3_street_hold": ["main_street_cell", "side_lane_cell"],
+      "m13_turn_4_inner_wall": ["main_street_cell", "inner_wall_cell", "enemy_flag_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["gate_entry_cell", "main_street_cell"],
+      "2": ["main_street_cell", "side_lane_cell"],
+      "3": ["main_street_cell", "inner_wall_cell", "enemy_flag_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["main_street_cell", "side_lane_cell", "inner_wall_cell"],
+      "deployment_advice": ["gate_entry_cell", "main_street_cell", "side_lane_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["main_street_cell", "enemy_flag_cell", "inner_wall_cell"],
+      "opening_log": ["gate_entry_cell", "main_street_cell", "side_lane_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["main_street_cell", "enemy_flag_cell", "inner_wall_cell"],
+      "defeat": ["gate_entry_cell", "main_street_cell", "side_lane_cell"]
+    },
+    "status_text": "第 13 关：平江之战。先夺十字主街，别在府衙名头前被深城夹墙耗死。",
+    "opening_log": "平江先夺的不是府衙名头，而是城门后的十字主街。主街不稳，再多兵也只会被深墙夹城一层层磨碎。"
+  },
+  "14": {
+    "has_flags": true,
+    "player_flag_cell": [3, 9],
+    "enemy_flag_cell": [18, 9],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [3, 9],
+    "event_anchor_cells": {
+      "river_line_cell": [11, 10],
+      "left_flank_cell": [8, 7],
+      "right_flank_cell": [17, 9],
+      "central_crossing_cell": [14, 10]
+    },
+    "turn_event_anchor_links": {
+      "m14_turn_2_cavalry_flank": ["left_flank_cell", "right_flank_cell", "river_line_cell"],
+      "m14_turn_3_hold_the_bank": ["river_line_cell", "left_flank_cell", "right_flank_cell"],
+      "m14_turn_4_river_crossing": ["river_line_cell", "central_crossing_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["left_flank_cell", "right_flank_cell", "river_line_cell"],
+      "2": ["river_line_cell", "central_crossing_cell", "left_flank_cell", "right_flank_cell"],
+      "3": ["central_crossing_cell", "left_flank_cell", "right_flank_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["river_line_cell", "left_flank_cell", "right_flank_cell", "central_crossing_cell"],
+      "deployment_advice": ["river_line_cell", "left_flank_cell", "right_flank_cell", "central_crossing_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["river_line_cell", "left_flank_cell", "right_flank_cell"],
+      "opening_log": ["river_line_cell", "left_flank_cell", "right_flank_cell", "central_crossing_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["river_line_cell", "central_crossing_cell", "left_flank_cell", "right_flank_cell"],
+      "defeat": ["river_line_cell", "left_flank_cell", "right_flank_cell", "central_crossing_cell"]
+    },
+    "status_text": "第 14 关：北伐中原。先稳河线与两翼，别让王保保把平野卷起来。",
+    "opening_log": "北伐先换的不是一阵胜负，而是河线与两翼的那口中原气。只要让王保保把平野卷起来，前军再硬也会被撕开。"
+  },
+  "15": {
+    "has_flags": true,
+    "player_flag_cell": [3, 9],
+    "enemy_flag_cell": [18, 9],
+    "optional_survivor_goal": 5,
+    "deployment_limit": 6,
+    "cursor_cell": [3, 9],
+    "event_anchor_cells": {
+      "outer_gate_cell": [8, 8],
+      "imperial_way_cell": [10, 8],
+      "inner_wall_cell": [14, 7],
+      "side_gate_cell": [16, 8]
+    },
+    "turn_event_anchor_links": {
+      "m15_turn_2_gate_breach": ["outer_gate_cell", "side_gate_cell", "imperial_way_cell", "inner_wall_cell"],
+      "m15_turn_3_inner_gates": ["imperial_way_cell", "side_gate_cell", "inner_wall_cell"],
+      "m15_turn_4_palace": ["side_gate_cell", "enemy_flag_cell", "imperial_way_cell"]
+    },
+    "threat_forecast_anchor_links": {
+      "1": ["outer_gate_cell", "imperial_way_cell", "inner_wall_cell"],
+      "2": ["side_gate_cell", "imperial_way_cell", "inner_wall_cell"],
+      "3": ["side_gate_cell", "inner_wall_cell", "enemy_flag_cell"]
+    },
+    "camp_anchor_links": {
+      "mission_advice": ["side_gate_cell", "imperial_way_cell", "inner_wall_cell", "enemy_flag_cell"],
+      "deployment_advice": ["outer_gate_cell", "side_gate_cell", "imperial_way_cell", "inner_wall_cell"]
+    },
+    "setup_text_anchor_links": {
+      "status_text": ["side_gate_cell", "imperial_way_cell", "inner_wall_cell"],
+      "opening_log": ["side_gate_cell", "imperial_way_cell", "inner_wall_cell", "enemy_flag_cell"]
+    },
+    "result_dialogue_anchor_links": {
+      "victory": ["side_gate_cell", "imperial_way_cell", "inner_wall_cell", "enemy_flag_cell"],
+      "defeat": ["side_gate_cell", "imperial_way_cell", "inner_wall_cell", "enemy_flag_cell"]
+    },
+    "status_text": "第 15 关：大都入城。先破偏门、御道、内墙几层旧势，别被宫城拖住最后那口气。",
+    "opening_log": "大都先破的不是一道门，而是偏门、御道、内墙这几层旧势。只要被宫城拖住，元廷就还能续住最后那口气。"
+  }
+}
